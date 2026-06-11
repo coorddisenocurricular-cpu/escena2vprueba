@@ -1,0 +1,358 @@
+{
+  "institution": {
+    "name": "Universidad del Valle de Puebla",
+    "abbrev": "UVP",
+    "city": "Puebla, México",
+    "year": 2026,
+    "anniversary": 45
+  },
+  "program": {
+    "name": "Licenciatura en Pedagogía",
+    "modality": "Escolarizada",
+    "plan": "2026",
+    "design": "Rígido",
+    "semesters": 8,
+    "weeklyHours": 26,
+    "totalHA": 3104,
+    "totalHI": 2752,
+    "totalCredits": 342,
+    "accreditation": "CIEES",
+    "model": "Tlamatini"
+  },
+  "diagnostic": {
+    "title": "Diagnóstico Institucional 6PD",
+    "period": "Marzo 2026",
+    "sample": 76,
+    "careerPedagogia": 65.8,
+    "careerLenguas": 34.2,
+    "female": 86.8,
+    "ageRange": "20–22 años",
+    "single": 93.4,
+    "stats": [
+      { "value": "76", "label": "Estudiantes encuestados", "icon": "👥" },
+      { "value": "65.8%", "label": "De Pedagogía", "icon": "🎓" },
+      { "value": "86.8%", "label": "Género femenino", "icon": "♀" },
+      { "value": "46.1%", "label": "Señala empleabilidad como razón de permanencia", "icon": "💼" },
+      { "value": "43.4%", "label": "Identifica orientación vocacional como estrategia clave", "icon": "🧭" },
+      { "value": "25%", "label": "En riesgo por falta de motivación", "icon": "⚡" }
+    ]
+  },
+  "problems": [
+    {
+      "id": 1,
+      "title": "Bases científicas del aprendizaje",
+      "description": "El plan vigente no contempla asignaturas que fundamenten científicamente los procesos de aprendizaje desde las ciencias cognitivas y biológicas.",
+      "solution": "Eje formativo de neurociencias que recorre los primeros 6 semestres: desde Bases Neuroquímicas hasta Variabilidad Neurocognitiva.",
+      "icon": "🧠"
+    },
+    {
+      "id": 2,
+      "title": "Competencias digitales y tecnoeducativas",
+      "description": "Brecha entre la formación recibida y las exigencias del mercado laboral en tecnologías emergentes: gamificación, activos digitales, ecosistemas virtuales.",
+      "solution": "Progresión sistemática: Pensamiento Algorítmico → Arquitectura de Software → Gamificación → Producción de Activos Digitales → Analítica Educativa.",
+      "icon": "💻"
+    },
+    {
+      "id": 3,
+      "title": "Desarrollo socioemocional y metacognición",
+      "description": "El 25% en riesgo señala falta de motivación. El burnout académico documentado impacta la permanencia y no hay asignaturas de autorregulación.",
+      "solution": "Metacognición y Autorregulación del Aprendizaje (2.° sem.) + Desarrollo Socioemocional y Regulación Cognitiva (4.° sem.).",
+      "icon": "❤️"
+    },
+    {
+      "id": 4,
+      "title": "Vinculación con empleabilidad",
+      "description": "El 46.1% identifica los servicios de empleabilidad como razón principal de permanencia. El plan vigente no articula competencias empresariales ni de gestión.",
+      "solution": "Gestión del Posicionamiento Institucional, Modelos de Negocio e Innovación, Política del Sistema Educativo + Línea de Pedagogía Empresarial.",
+      "icon": "🚀"
+    },
+    {
+      "id": 5,
+      "title": "Trayectoria de investigación articulada",
+      "description": "Esfuerzos aislados de investigación que no constituyen una trayectoria coherente, limitando la capacidad de titulación rigurosa.",
+      "solution": "Epistemología (5.°) → Investigación Socioeducativa (6.°) → Seminario I (7.°) → Seminario II (8.°): trayectoria progresiva y acumulativa.",
+      "icon": "🔬"
+    },
+    {
+      "id": 6,
+      "title": "Orientación vocacional e identidad profesional",
+      "description": "Más del 60% ingresó sin orientación vocacional suficiente. Los perfiles no son percibidos como instrumentos efectivos de proyección profesional.",
+      "solution": "Discurso y Argumentación Académica + Ciencias del Aprendizaje desde 1.° semestre. Deontología (3.°) y Fundamentos Filosóficos (4.°) consolidan la identidad.",
+      "icon": "🎯"
+    }
+  ],
+  "axes": [
+    {
+      "id": "neurociencias",
+      "title": "Neurociencias del Aprendizaje",
+      "description": "Eje que recorre los primeros 6 semestres, desde las bases biológicas hasta la variabilidad neurocognitiva en el aula.",
+      "color": "#7C3AED",
+      "subjects": ["Bases Neuroquímicas y Biológicas", "Neurofisiología y Arquitectura Cerebral", "Neurodesarrollo a lo Largo del Ciclo Vital", "Procesos Cognitivos en el Aula", "Motivación y Emoción en el Aula", "Variabilidad Neurocognitiva"]
+    },
+    {
+      "id": "tecnologia",
+      "title": "Tecnología Educativa",
+      "description": "Progresión de competencias digitales desde el pensamiento algorítmico hasta la analítica y auditoría educativa.",
+      "color": "#0EA5E9",
+      "subjects": ["Fundamentos del Pensamiento Algorítmico", "Arquitectura de Software Educativo", "Diseño de Ecosistemas Virtuales", "Gamificación", "Producción de Activos Digitales", "Analítica Educativa"]
+    },
+    {
+      "id": "socioemocional",
+      "title": "Desarrollo Socioemocional",
+      "description": "Atención al bienestar, metacognición y regulación cognitiva como competencias profesionales del pedagogo.",
+      "color": "#EC4899",
+      "subjects": ["Metacognición y Autorregulación del Aprendizaje", "Desarrollo Socioemocional y Regulación Cognitiva", "Diseño Universal y Estrategias de Enseñanza"]
+    },
+    {
+      "id": "empleabilidad",
+      "title": "Empleabilidad y Gestión",
+      "description": "Competencias para actuar en entornos organizacionales diversos, vinculando formación académica con el mercado laboral.",
+      "color": "#F59E0B",
+      "subjects": ["Gestión del Posicionamiento e Identidad Institucional", "Modelos de Negocio y Gestión de la Innovación", "Política, Estructura y Gestión del Sistema Educativo", "Marco Jurídico y Derechos Fundamentales en Educación"]
+    },
+    {
+      "id": "investigacion",
+      "title": "Trayectoria de Investigación",
+      "description": "Formación investigativa progresiva que culmina en artículo o tesis con rigor metodológico.",
+      "color": "#10B981",
+      "subjects": ["Epistemología y Construcción del Conocimiento", "Investigación Socioeducativa", "Seminario de Investigación I", "Seminario de Investigación II", "Auditoría y Prospectiva de la Calidad Educativa"]
+    },
+    {
+      "id": "identidad",
+      "title": "Identidad y Ética Profesional",
+      "description": "Construcción de la identidad vocacional del pedagogo desde el primer semestre hasta los fundamentos filosóficos.",
+      "color": "#EF4444",
+      "subjects": ["Discurso y Argumentación Académica", "Antropología Social Contemporánea", "Deontología y Ética del Ejercicio Profesional", "Fundamentos Filosóficos de la Pedagogía", "Historia y Poder en la Educación"]
+    }
+  ],
+  "semesters": [
+    {
+      "number": 1,
+      "label": "Primer Semestre",
+      "totalHA": 368,
+      "totalHI": 256,
+      "totalCredits": 39,
+      "subjects": [
+        { "key": "DAP-101", "name": "Discurso y Argumentación Académica", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "identidad" },
+        { "key": "NBC-102", "name": "Bases Neuroquímicas y Biológicas del Comportamiento", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "neurociencias" },
+        { "key": "TCA-103", "name": "Ciencias del Aprendizaje", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "neurociencias" },
+        { "key": "LCA-104", "name": "Fundamentos del Pensamiento Algorítmico", "ha": 64, "hi": 32, "credits": 6, "type": "A", "axis": "tecnologia" },
+        { "key": "ASC-105", "name": "Antropología Social Contemporánea", "ha": 48, "hi": 32, "credits": 5, "type": "A", "axis": "identidad" },
+        { "key": "DUE-106", "name": "Diseño Universal y Estrategias de Enseñanza", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "socioemocional" }
+      ]
+    },
+    {
+      "number": 2,
+      "label": "Segundo Semestre",
+      "totalHA": 384,
+      "totalHI": 288,
+      "totalCredits": 42,
+      "subjects": [
+        { "key": "MAA-201", "name": "Metacognición y Autorregulación del Aprendizaje", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "socioemocional" },
+        { "key": "AFN-202", "name": "Neurofisiología y Arquitectura Cerebral", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "neurociencias", "prereq": "NBC-102" },
+        { "key": "MPA-203", "name": "Modelos y Paradigmas Educativos Actuales", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "identidad", "prereq": "TCA-103" },
+        { "key": "ASE-204", "name": "Arquitectura de Software Educativo", "ha": 64, "hi": 48, "credits": 7, "type": "A/L", "axis": "tecnologia", "prereq": "LCA-104" },
+        { "key": "SDS-205", "name": "Sociología y Dinámicas Sociales", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "identidad" },
+        { "key": "IIN-206", "name": "Ingeniería de la Instrucción", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "tecnologia" }
+      ]
+    },
+    {
+      "number": 3,
+      "label": "Tercer Semestre",
+      "totalHA": 336,
+      "totalHI": 240,
+      "totalCredits": 36,
+      "subjects": [
+        { "key": "DEE-301", "name": "Deontología y Ética del Ejercicio Profesional", "ha": 48, "hi": 32, "credits": 5, "type": "A", "axis": "identidad" },
+        { "key": "ONB-302", "name": "Neurodesarrollo a lo Largo del Ciclo Vital", "ha": 48, "hi": 32, "credits": 5, "type": "A", "axis": "neurociencias", "prereq": "AFN-202" },
+        { "key": "PCA-303", "name": "Procesos de Aprendizaje", "ha": 48, "hi": 32, "credits": 5, "type": "A", "axis": "neurociencias", "prereq": "MPA-203" },
+        { "key": "AEV-304", "name": "Diseño de Ecosistemas Virtuales Educativos", "ha": 64, "hi": 48, "credits": 7, "type": "A/L", "axis": "tecnologia" },
+        { "key": "GPS-305", "name": "Historia y Poder en la Educación", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "identidad" },
+        { "key": "DGM-306", "name": "Diseño y Gestión de Mediadores Pedagógicos", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "tecnologia" }
+      ]
+    },
+    {
+      "number": 4,
+      "label": "Cuarto Semestre",
+      "totalHA": 384,
+      "totalHI": 288,
+      "totalCredits": 42,
+      "subjects": [
+        { "key": "NER-401", "name": "Desarrollo Socioemocional y Regulación Cognitiva", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "socioemocional" },
+        { "key": "PCA-402", "name": "Procesos Cognitivos en el Aula", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "neurociencias", "prereq": "ONB-302" },
+        { "key": "DMD-403", "name": "Gamificación", "ha": 64, "hi": 48, "credits": 7, "type": "A/L", "axis": "tecnologia" },
+        { "key": "PAD-404", "name": "Producción de Activos Digitales de Aprendizaje", "ha": 64, "hi": 48, "credits": 7, "type": "A/L", "axis": "tecnologia" },
+        { "key": "ETE-405", "name": "Fundamentos Filosóficos de la Pedagogía", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "identidad" },
+        { "key": "PEG-406", "name": "Política, Estructura y Gestión del Sistema Educativo", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "empleabilidad", "prereq": "GPS-305" }
+      ]
+    },
+    {
+      "number": 5,
+      "label": "Quinto Semestre",
+      "totalHA": 416,
+      "totalHI": 320,
+      "totalCredits": 46,
+      "subjects": [
+        { "key": "GPI-501", "name": "Gestión del Posicionamiento e Identidad Institucional", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "empleabilidad" },
+        { "key": "PME-502", "name": "Motivación y Emoción en el Aula", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "neurociencias", "prereq": "PCA-402" },
+        { "key": "DRC-503", "name": "Diseño y Reingeniería Curricular Contemporánea", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "identidad" },
+        { "key": "ITC-504", "name": "Inglés I", "ha": 96, "hi": 80, "credits": 11, "type": "A/L", "axis": "idiomas" },
+        { "key": "ECC-505", "name": "Epistemología y Construcción del Conocimiento", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "investigacion" },
+        { "key": "MJD-506", "name": "Marco Jurídico y Derechos Fundamentales en Educación", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "empleabilidad", "prereq": "PEG-406" }
+      ]
+    },
+    {
+      "number": 6,
+      "label": "Sexto Semestre",
+      "totalHA": 384,
+      "totalHI": 304,
+      "totalCredits": 43,
+      "subjects": [
+        { "key": "MNG-601", "name": "Modelos de Negocio y Gestión de la Innovación", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "empleabilidad" },
+        { "key": "NDC-602", "name": "Variabilidad Neurocognitiva", "ha": 80, "hi": 64, "credits": 9, "type": "A", "axis": "neurociencias", "prereq": "PME-502" },
+        { "key": "MIS-603", "name": "Investigación Socioeducativa", "ha": 80, "hi": 64, "credits": 9, "type": "A", "axis": "investigacion" },
+        { "key": "ITC-604", "name": "Inglés II", "ha": 96, "hi": 80, "credits": 11, "type": "A/L", "axis": "idiomas", "prereq": "ITC-504" },
+        { "key": "EAA-605", "name": "Evaluación de los Aprendizajes", "ha": 64, "hi": 48, "credits": 7, "type": "A", "axis": "tecnologia" }
+      ]
+    },
+    {
+      "number": 7,
+      "label": "Séptimo Semestre",
+      "totalHA": 416,
+      "totalHI": 336,
+      "totalCredits": 47,
+      "subjects": [
+        { "key": "SID-701", "name": "Seminario de Investigación I", "ha": 80, "hi": 64, "credits": 9, "type": "A", "axis": "investigacion" },
+        { "key": "EPP-702", "name": "Optativa I", "ha": 80, "hi": 64, "credits": 9, "type": "Optativa", "axis": "optativas" },
+        { "key": "EPP-703", "name": "Optativa II", "ha": 80, "hi": 64, "credits": 9, "type": "Optativa", "axis": "optativas" },
+        { "key": "IAP-704", "name": "Inglés III", "ha": 96, "hi": 80, "credits": 11, "type": "A/L", "axis": "idiomas", "prereq": "ITC-604" },
+        { "key": "EAC-705", "name": "Analítica Educativa", "ha": 80, "hi": 64, "credits": 9, "type": "A", "axis": "tecnologia", "prereq": "EAA-605" }
+      ]
+    },
+    {
+      "number": 8,
+      "label": "Octavo Semestre",
+      "totalHA": 416,
+      "totalHI": 336,
+      "totalCredits": 47,
+      "subjects": [
+        { "key": "DVD-801", "name": "Seminario de Investigación II", "ha": 80, "hi": 64, "credits": 9, "type": "A", "axis": "investigacion" },
+        { "key": "EEA-802", "name": "Optativa III", "ha": 80, "hi": 64, "credits": 9, "type": "Optativa", "axis": "optativas", "prereq": "EPP-702" },
+        { "key": "EEA-803", "name": "Optativa IV", "ha": 80, "hi": 64, "credits": 9, "type": "Optativa", "axis": "optativas", "prereq": "EPP-703" },
+        { "key": "CLG-804", "name": "Inglés IV", "ha": 96, "hi": 80, "credits": 11, "type": "A/L", "axis": "idiomas", "prereq": "IAP-704" },
+        { "key": "APC-805", "name": "Auditoría y Prospectiva de la Calidad Educativa", "ha": 80, "hi": 64, "credits": 9, "type": "A", "axis": "investigacion", "prereq": "EAC-705" }
+      ]
+    }
+  ],
+  "electives": {
+    "lines": [
+      {
+        "id": "neurotec",
+        "title": "Línea 1: Neurotecnología Educativa",
+        "description": "Integración de neurociencia y tecnología para transformar los procesos de enseñanza-aprendizaje.",
+        "color": "#7C3AED",
+        "subjects": [
+          { "name": "Interfaces Cerebro-Computadora para el Aprendizaje", "description": "Sistemas de neurofeedback para optimización de atención, memoria y autorregulación cognitiva en entornos educativos." },
+          { "name": "Neurociencia Computacional y Aprendizaje Adaptativo", "description": "Algoritmos que personalizan trayectorias formativas a partir de indicadores neurocognitivos." },
+          { "name": "Neurofeedback y Estimulación Cognitiva", "description": "Técnicas de estimulación para rehabilitación y potenciación del aprendizaje." },
+          { "name": "Diseño de Experiencias con Realidad Extendida", "description": "Experiencias inmersivas (XR) fundamentadas en principios de neurodesarrollo." }
+        ]
+      },
+      {
+        "id": "hospitalaria",
+        "title": "Línea 2: Pedagogía Hospitalaria y Empresarial",
+        "description": "Intervención pedagógica en contextos no escolares: hospitales, empresas y organizaciones.",
+        "color": "#EC4899",
+        "subjects": [
+          { "name": "Pedagogía Hospitalaria y Entornos de Cuidado", "description": "Programas educativos para pacientes pediátricos y adultos en situación de hospitalización prolongada." },
+          { "name": "Formación Corporativa y Gestión del Talento", "description": "Modelos de capacitación basados en neurociencia para mejorar el desempeño profesional en organizaciones." },
+          { "name": "Consultoría Pedagógica y Desarrollo Organizacional", "description": "Sistemas de evaluación y mejora continua de procesos formativos en instituciones y empresas." },
+          { "name": "Intervención Educativa en Contextos Clínicos y de Rehabilitación", "description": "Diseño de programas pedagógicos para entornos de rehabilitación y atención clínica." }
+        ]
+      }
+    ]
+  },
+  "researchProgram": {
+    "name": "Neurociencia Aplicada, Tecnología Educativa e Investigación Pedagógica",
+    "phases": [
+      {
+        "semester": 7,
+        "title": "Fase I: Diseño y Exploración",
+        "description": "El estudiante define un problema de investigación vinculado al campo pedagógico. Producto: Protocolo de Investigación con avance de diseño o intervención.",
+        "subjects": ["Seminario de Investigación I", "Analítica Educativa", "Optativas de especialización"]
+      },
+      {
+        "semester": 8,
+        "title": "Fase II: Validación y Comunicación",
+        "description": "El estudiante perfecciona su propuesta. Resultado: artículo de investigación o tesis de grado con rigor metodológico.",
+        "subjects": ["Seminario de Investigación II", "Auditoría y Prospectiva de la Calidad Educativa", "Optativas avanzadas"]
+      }
+    ],
+    "axes": [
+      {
+        "id": "A",
+        "title": "Eje A: Neurotecnología Educativa",
+        "topics": [
+          "Interfaces cerebro-computadora aplicadas al aprendizaje",
+          "Modelos adaptativos de aprendizaje basados en neurociencia computacional",
+          "Realidad extendida y estimulación cognitiva"
+        ]
+      },
+      {
+        "id": "B",
+        "title": "Eje B: Pedagogía Hospitalaria y Empresarial",
+        "topics": [
+          "Pedagogía hospitalaria y entornos de cuidado",
+          "Formación corporativa y gestión del talento organizacional",
+          "Consultoría pedagógica y desarrollo organizacional"
+        ]
+      }
+    ]
+  },
+  "profiles": {
+    "ingreso": {
+      "conocimientos": [
+        "Fundamentos de ciencias sociales, biología básica y psicología para comprender los procesos de enseñanza-aprendizaje",
+        "Principios generales de cultura, historia y funcionamiento de sistemas educativos",
+        "Nociones básicas de tecnología, entornos digitales y herramientas de productividad"
+      ],
+      "habilidades": [
+        "Pensamiento analítico y reflexivo en la comprensión de fenómenos sociales",
+        "Uso eficiente de herramientas tecnológicas y plataformas digitales",
+        "Comunicación estructurada con capacidad de síntesis y argumentación"
+      ],
+      "aptitudes": [
+        "Inclinación hacia la educación, el desarrollo humano y la neurociencia",
+        "Disciplina, empatía y disposición para el trabajo colaborativo",
+        "Conducta ética y sensibilidad social ante la diversidad"
+      ]
+    },
+    "egreso": {
+      "conocimientos": [
+        "Fundamentos de neurofisiología, arquitectura cerebral y neurodesarrollo a lo largo del ciclo vital",
+        "Principios de las ciencias del aprendizaje, modelos educativos actuales e ingeniería de la instrucción",
+        "Marcos de analítica educativa, investigación socioeducativa y auditoría de calidad"
+      ],
+      "habilidades": [
+        "Diseñar ecosistemas virtuales, activos digitales y experiencias de ludificación",
+        "Implementar programas de intervención pedagógica en contextos escolares, hospitalarios y empresariales",
+        "Desarrollar procesos de investigación socioeducativa y analítica de datos del aprendizaje"
+      ],
+      "actitudes": [
+        "Compromiso firme con la deontología profesional, la inclusión educativa y la responsabilidad social",
+        "Liderazgo transformador y colaborativo en la gestión de proyectos educativos",
+        "Innovación constante, sensibilidad intercultural y adaptabilidad frente a transformaciones tecnológicas"
+      ]
+    }
+  },
+  "axisColors": {
+    "neurociencias": "#7C3AED",
+    "tecnologia": "#0EA5E9",
+    "socioemocional": "#EC4899",
+    "empleabilidad": "#F59E0B",
+    "investigacion": "#10B981",
+    "identidad": "#EF4444",
+    "idiomas": "#6B7280",
+    "optativas": "#8B5CF6"
+  }
+}

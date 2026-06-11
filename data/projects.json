@@ -1,0 +1,121 @@
+{
+  "PUENTES": {
+    "id": "PUENTES",
+    "title": "Puentes de Permanencia",
+    "subtitle": "Programa de Mentoría entre Pares",
+    "eje": "Eje 3",
+    "ejeTitulo": "Bajo acompañamiento académico y emocional",
+    "color": "#10B981",
+    "alumnas": ["Montserrat Aguilar Santiago", "Yadira Carrera Ramos"],
+    "materia": "Educación para la Diversidad",
+    "docente": "Rosa Beatriz Rangel García",
+    "fecha": "Mayo 2026",
+    "problema": "Estudiantes de nuevo ingreso enfrentan barreras psicoemocionales (ansiedad, aislamiento, baja autoestima), falta de referentes profesionales y ausencia de redes de apoyo institucional, lo que eleva el riesgo de deserción en el primer año.",
+    "objetivo": "Fortalecer el acompañamiento académico, psicoemocional y profesional de estudiantes de nuevo ingreso mediante mentorías entre pares, incrementando el sentido de pertenencia y contribuyendo a la reducción de reprobación y deserción.",
+    "descripcion": "Programa institucional donde alumnos de semestres avanzados (promedio ≥ 8) acompañan a estudiantes de nuevo ingreso. Diferencia clave vs. tutorías tradicionales: opera desde cercanía sociocultural, reduce inhibición emocional y activa sentido de pertenencia. Sustentado en la Teoría de la Autodeterminación (Ryan y Deci), el DUA (SEP 2023) y la Zona de Desarrollo Próximo (Vygotsky).",
+    "impacto": "96% de mentees reportó mejoras en integración (Martínez Presas et al., 2025). Meta: reducción ≥ 15% en deserción vs. grupos sin mentoría.",
+    "fases": [
+      "Semanas 1-2: Taller de capacitación para mentores (6 horas) — escucha activa, identificación de BAP, bitácora digital. Producto: hasta 20 mentores certificados.",
+      "Semanas 3-14: Sesiones individuales semanales de 30 min (máx. 3 mentees por mentor). Sistema semáforo quincenal (verde/amarillo/rojo) en Google Sheets.",
+      "Semanas 5, 9 y 13: Círculos de diálogo grupales (1 hora, 8-10 personas) — adaptación, identidad profesional y proyección personal."
+    ],
+    "indicadores": [
+      "Asistencia ≥ 80% de sesiones por dupla mentor-mentee",
+      "Satisfacción mentee ≥ 4/5 en escala Likert",
+      "Sin rezago académico nuevo en mentees",
+      "Reducción de deserción ≥ 15% vs. grupo control",
+      "Incremento significativo de sentido de pertenencia (escala pre-post)"
+    ],
+    "recursos": "Sin presupuesto adicional significativo. Plataformas gratuitas: Google Forms, Google Sheets, videollamadas. Mentores incentivados con constancias institucionales."
+  },
+  "BECAS": {
+    "id": "BECAS",
+    "title": "Becas, Flexibilidad y Accesibilidad",
+    "subtitle": "Programa Integral para Estudiantes en Vulnerabilidad",
+    "eje": "Eje 5",
+    "ejeTitulo": "Presión económica y carga académica",
+    "color": "#F59E0B",
+    "alumnas": ["Sayuri Hernández Salgado", "Evelyn Pérez Martínez"],
+    "matriculas": ["PD47501", "PD47175"],
+    "materia": "Educación para la Diversidad",
+    "docente": "Rosa Beatriz Rangel García",
+    "fecha": "Mayo 2026",
+    "problema": "El 19.7% de estudiantes identifica las dificultades económicas como causa de abandono. Existe presencia de alumnos con discapacidad sin registro sistematizado. La rigidez horaria impide el balance entre estudio y trabajo.",
+    "objetivo": "Otorgar subsidio económico, reajuste de horarios y atención integral al 95% de estudiantes identificados en vulnerabilidad socioeconómica o con necesidades de accesibilidad durante el semestre.",
+    "descripcion": "Propuesta que combina tres ejes: becas focalizadas con comité evaluador, rutas de flexibilidad horaria mediante plataformas asíncronas, y un sistema de registro inclusivo de discapacidad. Sustentado en UNESCO (2020), ODS 4 y Meta 4.5 CEPAL/ONU.",
+    "impacto": "Reducción de ansiedad y estrés crónico. Docentes con competencias socioemocionales para aulas empáticas. Atención activa de discapacidades motrices, sensoriales y cognitivas.",
+    "fases": [
+      "Semanas 1-4: Censo y Registro Institucional Inclusivo — sistema digital para diagnosticar y registrar alumnos con discapacidad, tipos y necesidades.",
+      "Semanas 1-8: Gestión Institucional — convocatorias semestrales de becas con requisitos, comité evaluador y seguimiento de rendimiento.",
+      "Semanas 5-12: Formación docente en competencias socioemocionales y herramientas tecnológicas (talleres).",
+      "Semanas 9-16: Mediación pedagógica y rutas de hibridación con plataformas asíncronas (Google Classroom, EDX, Moodle). Cierre y rendición de cuentas."
+    ],
+    "indicadores": [
+      "% de permanencia/retención semestral de alumnos censados",
+      "Número de estudiantes que regularizan carga académica vía modalidad flexible",
+      "Reporte cualitativo semestral del estatus socioeconómico y académico",
+      "Base de datos unificada del censo de discapacidad implementada"
+    ],
+    "recursos": "Departamento de Becas, Control Escolar, Dirección de la Licenciatura. Plataformas: EDX (Dirección Instruccional), Google Classroom, Moodle. Área de Educación Continua y aulas equipadas."
+  },
+  "EMPLEABILIDAD": {
+    "id": "EMPLEABILIDAD",
+    "title": "Vinculación y Empleabilidad Digital",
+    "subtitle": "Estrategias pedagógicas virtuales para la permanencia",
+    "eje": "Eje 1",
+    "ejeTitulo": "Falta de motivación e inconformidad con el plan de estudios",
+    "color": "#0EA5E9",
+    "alumnas": ["Alumnas de 6.° Semestre de Pedagogía UVP"],
+    "materia": "Mediación Pedagógica en Ambientes Virtuales",
+    "docente": "Docente UVP",
+    "fecha": "Abril 2026",
+    "problema": "El 25% de la deserción se atribuye a falta de motivación; el 13.2% a inconformidad con el plan de estudios. Solo el 25% tenía claridad vocacional al ingresar. El 48.1% identifica los servicios de empleabilidad como estrategia clave de permanencia.",
+    "objetivo": "Reducir la deserción en modalidad en línea mediante estrategias de vinculación y empleabilidad digital que permitan reconocer la relevancia práctica de los estudios, fortalecer competencias profesionales y aumentar la motivación para concluir la formación.",
+    "descripcion": "Propuesta de intervención virtual de 5 meses que articula webinars con empleadores, una bolsa de trabajo digital institucional, ferias virtuales de empleo y talleres en línea de empleabilidad. Usa TIC (Zoom, Meet), TAC (Moodle, Google Classroom) y TEP (LinkedIn, comunidades de egresados). Sustentado en Tinto (1993), TAD de Deci y Ryan (2000) y teoría de empleabilidad de Yorke (2006).",
+    "impacto": "Estudiantes que visualizan oportunidades reales de inserción laboral. Disminución en intención de abandono. Tránsito de la teoría abstracta hacia aprendizaje significativo aplicado.",
+    "fases": [
+      "Mes 1: Webinars semanales con empleadores los viernes — conocer demandas del mercado, acercamiento con profesionales del campo pedagógico.",
+      "Mes 2: Lanzamiento de bolsa de trabajo digital institucional — registro de perfiles estudiantiles, difusión de vacantes, vinculación con egresados.",
+      "Mes 3: Ferias virtuales de empleo — interacción en tiempo real con reclutadores de empresas educativas, hospitalarias y corporativas.",
+      "Meses 4-5: Talleres en línea de empleabilidad — elaboración de currículum, preparación para entrevistas, competencias socioemocionales para el trabajo."
+    ],
+    "indicadores": [
+      "% de participación en webinars, ferias y talleres semanales",
+      "Número de perfiles creados en plataforma institucional",
+      "Cantidad de estudiantes que acceden a entrevistas o logran vacante",
+      "Cuestionario final sobre claridad de utilidad práctica de la carrera",
+      "Comparación tasa de deserción 7.9% (referencia Puebla) vs. permanencia al finalizar 5 meses"
+    ],
+    "recursos": "Plataformas: Google Classroom, Moodle, Zoom, Google Meet, LinkedIn. Diagrama de Gantt para planificación. Videoconferencias semanales los viernes."
+  },
+  "TUTORIAS": {
+    "id": "TUTORIAS",
+    "title": "Tutorías Personalizadas y Diversificadas",
+    "subtitle": "Acompañamiento tutorial con enfoque en diversidad",
+    "eje": "Eje 3",
+    "ejeTitulo": "Bajo acompañamiento académico y emocional",
+    "color": "#7C3AED",
+    "alumnas": ["Valia Kristin Galindo Gaspar", "Arantza Salgado Sumano"],
+    "materia": "Educación para la Diversidad",
+    "docente": "Rosa Beatriz Rangel García",
+    "fecha": "27 de Mayo del 2026",
+    "problema": "Solo el 25% de estudiantes tenía claridad vocacional al ingresar. El 35.5% calificó la orientación recibida como insuficiente y el 26.3% no recibió ninguna. La ausencia de acompañamiento personalizado eleva el riesgo de deserción, especialmente en estudiantes con neurodivergencias, ansiedad o condiciones de vida complejas.",
+    "objetivo": "Implementar un programa de acompañamiento tutorial personalizado y grupal para identificar oportunamente a estudiantes en riesgo, brindándoles herramientas académicas y socioemocionales para asegurar permanencia y continuidad en la licenciatura.",
+    "descripcion": "Programa de 16 semanas en 4 fases: diagnóstico preventivo (entrevista semiestructurada con semaforización verde/amarillo/rojo), diseño de un Manual de Seguimiento para Tutores (PDF interactivo), ejecución de tutorías individuales y talleres grupales con ajustes razonables (SEP, 2018). Incluye modalidad híbrida, materiales con tipografía para dislexia, evaluación alternativa por portafolio y tutorías de menor duración para neurodivergencias.",
+    "impacto": "Docentes más sensibles ante BAP. Reducción de reprobación y abandono en grupos intervenidos. Fortalecimiento de identidad vocacional y sentido de pertenencia en estudiantes de 2.°, 4.°, 6.° y 8.° semestre.",
+    "fases": [
+      "Semanas 1-2 — Diagnóstico y Captación Preventiva: Entrevista semiestructurada a estudiantes con factores de riesgo (rendimiento, inasistencias, situación socioemocional). Semaforización en 3 dimensiones.",
+      "Semanas 3-4 — Diseño de Recursos Operativos: Manual de Seguimiento para Tutores (PDF interactivo con protocolos de canalización a psicología y becas). Bitácoras digitales en nube.",
+      "Semanas 5-14 — Ejecución del Acompañamiento: Sesiones individuales (casos críticos confidenciales) + talleres grupales por semestre (2PD, 4PD, 6PD, 8PD). Ajustes razonables para neurodivergencias.",
+      "Semanas 15-16 — Evaluación y Cierre: Cotejo de índices de retención. Encuesta de satisfacción y percepción del bienestar estudiantil."
+    ],
+    "indicadores": [
+      "Tasa de retención semestral de estudiantes en semáforo rojo vs. sin intervención",
+      "Asistencia y participación en talleres grupales (meta ≥ 80%)",
+      "Satisfacción en encuesta de percepción del bienestar (escala Likert)",
+      "Porcentaje de estudiantes que acceden a servicios de canalización (psicología, becas)",
+      "Reducción de reprobación en grupos con tutorías personalizadas"
+    ],
+    "recursos": "Google Forms (diagnóstico), cubículo de tutorías privado, Manual PDF interactivo (flippingbook), bitácoras en hojas de cálculo compartidas, infografías de primeros auxilios psicológicos."
+  }
+}

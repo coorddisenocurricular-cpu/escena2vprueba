@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 72" width="220" height="72">
+  <defs>
+    <linearGradient id="uvpG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#F7A800"/>
+      <stop offset="35%"  stop-color="#E02060"/>
+      <stop offset="100%" stop-color="#8B2FC9"/>
+    </linearGradient>
+  </defs>
+  <!-- Monograma UVP: forma de U estilizada (dos brazos que bajan y se unen en punta) -->
+  <!-- Brazo izquierdo -->
+  <path d="M6 4 L6 46 Q6 62 22 62 Q30 62 36 54 L44 38"
+        stroke="url(#uvpG)" stroke-width="12" fill="none"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Brazo derecho -->
+  <path d="M62 4 L62 46 Q62 62 46 62 Q38 62 36 54 L44 38"
+        stroke="url(#uvpG)" stroke-width="12" fill="none"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Texto UVP -->
+  <text x="80" y="52" font-family="'Montserrat','Arial Black',sans-serif"
+        font-weight="800" font-size="44" fill="#111111" letter-spacing="-0.5">UVP</text>
+</svg>

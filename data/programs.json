@@ -1,0 +1,860 @@
+{
+  "DAP-101": {
+    "name": "Discurso y Argumentación Académica",
+    "description": "Al finalizar el curso, el estudiante identificará las características del discurso académico oral y escrito, construirá argumentos sólidos con estructura lógica y respaldo evidencial, y producirá textos académicos de géneros diversos con claridad, cohesión y adecuación al registro universitario.",
+    "objective": "Al finalizar el curso, el estudiante identificará las características del discurso académico oral y escrito, construirá argumentos sólidos con estructura lógica y respaldo evidencial, y producirá textos académicos de géneros diversos con claridad, cohesión y adecuación al registro universitario.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante identificará las características del discurso académico oral y escrito, construirá argumentos sólidos con estructura lógica y respaldo evidencial, y producirá textos académicos de géneros diversos con claridad, cohesión y adecuación al registro universitario."
+    ],
+    "units": [
+      "1. El discurso académico: características y contextos",
+      "2. Lógica argumentativa y estructura del argumento",
+      "3. Lectura crítica y comprensión de textos académicos",
+      "4. Producción de textos académicos argumentativos"
+    ]
+  },
+  "NBC-102": {
+    "name": "Bases Neuroquímicas y Biológicas del Comportamiento",
+    "description": "Al finalizar el curso, el estudiante comprenderá la estructura y el funcionamiento del sistema nervioso central y periférico, identificará los principales neurotransmisores y su relación con procesos cognitivos, emocionales y conductuales, y aplicará este conocimiento biológico al análisis de fenómenos del aprendizaje, la emoción y el comportamiento humano.",
+    "objective": "Al finalizar el curso, el estudiante comprenderá la estructura y el funcionamiento del sistema nervioso central y periférico, identificará los principales neurotransmisores y su relación con procesos cognitivos, emocionales y conductuales, y aplicará este conocimiento biológico al análisis de fenómenos del aprendizaje, la emoción y el comportamiento humano.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante comprenderá la estructura y el funcionamiento del sistema nervioso central y periférico, identificará los principales neurotransmisores y su relación con procesos cognitivos, emocionales y conductuales, y aplicará este conocimiento biológico al análisis de fenómenos del aprendizaje, la emoción y el comportamiento humano."
+    ],
+    "units": [
+      "1. Organización del sistema nervioso",
+      "2. Neuroanatomía funcional y lóbulos cerebrales",
+      "3. Neurotransmisores y moduladores del comportamiento",
+      "4. Bases biológicas del aprendizaje, la emoción y el desarrollo"
+    ]
+  },
+  "TCA-103": {
+    "name": "Ciencias del Aprendizaje",
+    "description": "Al finalizar el curso, el estudiante analizará las principales teorías del aprendizaje desde perspectivas conductistas, cognitivas, constructivistas y sociocultural, evaluará su evidencia empírica y sus implicaciones para el diseño de experiencias educativas, y aplicará principios científicos del aprendizaje al análisis y mejora de situaciones de enseñanza reales.",
+    "objective": "Al finalizar el curso, el estudiante analizará las principales teorías del aprendizaje desde perspectivas conductistas, cognitivas, constructivistas y sociocultural, evaluará su evidencia empírica y sus implicaciones para el diseño de experiencias educativas, y aplicará principios científicos del aprendizaje al análisis y mejora de situaciones de enseñanza reales.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante analizará las principales teorías del aprendizaje desde perspectivas conductistas, cognitivas, constructivistas y sociocultural, evaluará su evidencia empírica y sus implicaciones para el diseño de experiencias educativas, y aplicará principios científicos del aprendizaje al análisis y mejora de situaciones de enseñanza reales."
+    ],
+    "units": [
+      "1. Fundamentos epistemológicos de las ciencias del aprendizaje",
+      "2. Teorías conductistas y del procesamiento de la información",
+      "3. Teorías cognitivas, constructivistas y socioculturales",
+      "4. Motivación, emoción y aprendizaje autorregulado"
+    ]
+  },
+  "LCA-104": {
+    "name": "Fundamentos del Pensamiento Algorítmico",
+    "description": "Al finalizar el curso, el estudiante desarrollará habilidades de pensamiento computacional para descomponer problemas educativos complejos, diseñará algoritmos y secuencias lógicas aplicables a procesos de enseñanza y gestión del aprendizaje, y utilizará herramientas digitales básicas de programación visual y análisis de datos para la toma de decisiones en contextos educativos.",
+    "objective": "Al finalizar el curso, el estudiante desarrollará habilidades de pensamiento computacional para descomponer problemas educativos complejos, diseñará algoritmos y secuencias lógicas aplicables a procesos de enseñanza y gestión del aprendizaje, y utilizará herramientas digitales básicas de programación visual y análisis de datos para la toma de decisiones en contextos educativos.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante desarrollará habilidades de pensamiento computacional para descomponer problemas educativos complejos, diseñará algoritmos y secuencias lógicas aplicables a procesos de enseñanza y gestión del aprendizaje, y utilizará herramientas digitales básicas de programación visual y análisis de datos para la toma de decisiones en contextos educativos."
+    ],
+    "units": [
+      "1. Pensamiento computacional en educación",
+      "2. Lógica, secuencias y estructuras de decisión",
+      "3. Introducción a la programación visual y herramientas educativas",
+      "4. Datos, análisis y toma de decisiones educativas"
+    ]
+  },
+  "ASC-105": {
+    "name": "Antropología Social Contemporánea",
+    "description": "Al finalizar el curso, el estudiante comprenderá los fundamentos teóricos y metodológicos de la antropología social, analizará fenómenos culturales contemporáneos con herramientas etnográficas, y aplicará la perspectiva antropológica al estudio de los contextos sociales y culturales en los que ocurre el aprendizaje y la educación.",
+    "objective": "Al finalizar el curso, el estudiante comprenderá los fundamentos teóricos y metodológicos de la antropología social, analizará fenómenos culturales contemporáneos con herramientas etnográficas, y aplicará la perspectiva antropológica al estudio de los contextos sociales y culturales en los que ocurre el aprendizaje y la educación.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante comprenderá los fundamentos teóricos y metodológicos de la antropología social, analizará fenómenos culturales contemporáneos con herramientas etnográficas, y aplicará la perspectiva antropológica al estudio de los contextos sociales y culturales en los que ocurre el aprendizaje y la educación."
+    ],
+    "units": [
+      "1. Fundamentos de la antropología social",
+      "2. Cultura, identidad y diversidad en el mundo contemporáneo",
+      "3. Estructura social, poder y desigualdad",
+      "4. Antropología de la educación"
+    ]
+  },
+  "DUE-106": {
+    "name": "Diseño Universal y Estrategias de Enseñanza",
+    "description": "Al finalizar el curso, el estudiante aplicará los principios del Diseño Universal para el Aprendizaje al diseño de secuencias didácticas inclusivas, seleccionará estrategias de enseñanza con base en evidencia científica y en las necesidades de grupos diversos, y diseñará ambientes de aprendizaje accesibles que respondan a la heterogeneidad de los estudiantes.",
+    "objective": "Al finalizar el curso, el estudiante aplicará los principios del Diseño Universal para el Aprendizaje al diseño de secuencias didácticas inclusivas, seleccionará estrategias de enseñanza con base en evidencia científica y en las necesidades de grupos diversos, y diseñará ambientes de aprendizaje accesibles que respondan a la heterogeneidad de los estudiantes.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante aplicará los principios del Diseño Universal para el Aprendizaje al diseño de secuencias didácticas inclusivas, seleccionará estrategias de enseñanza con base en evidencia científica y en las necesidades de grupos diversos, y diseñará ambientes de aprendizaje accesibles que respondan a la heterogeneidad de los estudiantes."
+    ],
+    "units": [
+      "1. Fundamentos del Diseño Universal para el Aprendizaje (DUA)",
+      "2. Estrategias de enseñanza basadas en evidencia",
+      "3. Diseño de secuencias didácticas inclusivas",
+      "4. Ambientes de aprendizaje y diversidad en el aula"
+    ]
+  },
+  "MAA-201": {
+    "name": "",
+    "description": "Programa en elaboración.",
+    "objective": "",
+    "competencies": [],
+    "units": []
+  },
+  "AFN-202": {
+    "name": "",
+    "description": "Programa en elaboración.",
+    "objective": "",
+    "competencies": [],
+    "units": []
+  },
+  "MPA-203": {
+    "name": "Modelos y Paradigmas Educativos Actuales",
+    "description": "Al finalizar la asignatura, el estudiante será capaz de analizar y comparar los principales modelos y paradigmas educativos contemporáneos, comprendiendo sus fundamentos filosóficos, psicológicos y sociales. Podrá evaluar críticamente la pertinencia de distintos enfoques pedagógicos en contextos educativos específicos, y diseñar propuestas curriculares e instruccionales fundamentadas en el paradigma educativo más adecuado a los fines formativos y al perfil del estudiante.",
+    "objective": "Al finalizar la asignatura, el estudiante será capaz de analizar y comparar los principales modelos y paradigmas educativos contemporáneos, comprendiendo sus fundamentos filosóficos, psicológicos y sociales. Podrá evaluar críticamente la pertinencia de distintos enfoques pedagógicos en contextos educativos específicos, y diseñar propuestas curriculares e instruccionales fundamentadas en el paradigma educativo más adecuado a los fines formativos y al perfil del estudiante.",
+    "competencies": [
+      "Al finalizar la asignatura, el estudiante será capaz de analizar y comparar los principales modelos y paradigmas educativos contemporáneos, comprendiendo sus fundamentos filosóficos, psicológicos y sociales. Podrá evaluar críticamente la pertinencia de distintos enfoques pedagógicos en contextos educativos específicos, y diseñar propuestas curriculares e instruccionales fundamentadas en el paradigma educativo más adecuado a los fines formativos y al perfil del estudiante."
+    ],
+    "units": [
+      "Paradigmas educativos: fundamentos y evolución",
+      "Constructivismo social: Vygotsky, la zona de desarrollo próximo y el aprendizaje colaborativo",
+      "Cognitivismo y procesamiento de información: implicaciones pedagógicas",
+      "Modelos pedagógicos contemporáneos",
+      "Tecnología educativa y modelos híbridos",
+      "Educación en línea: modelos síncronos, asíncronos y sus condiciones de efectividad",
+      "Evaluación crítica y diseño curricular basado en paradigmas",
+      "Tendencias emergentes: educación regenerativa, biofilia y aprendizaje socioemocion"
+    ]
+  },
+  "ASE-204": {
+    "name": "Arquitectura de Software Educativo",
+    "description": "Al finalizar la asignatura, el estudiante será capaz de diseñar y evaluar la arquitectura de sistemas de software orientados al aprendizaje, comprendiendo los fundamentos del diseño instruccional digital, los estándares de interoperabilidad educativa y las tecnologías emergentes en el desarrollo de entornos virtuales. Podrá integrar principios pedagógicos en el diseño técnico de plataformas, aplicaciones educativas y sistemas adaptativos de aprendizaje.",
+    "objective": "Al finalizar la asignatura, el estudiante será capaz de diseñar y evaluar la arquitectura de sistemas de software orientados al aprendizaje, comprendiendo los fundamentos del diseño instruccional digital, los estándares de interoperabilidad educativa y las tecnologías emergentes en el desarrollo de entornos virtuales. Podrá integrar principios pedagógicos en el diseño técnico de plataformas, aplicaciones educativas y sistemas adaptativos de aprendizaje.",
+    "competencies": [
+      "Al finalizar la asignatura, el estudiante será capaz de diseñar y evaluar la arquitectura de sistemas de software orientados al aprendizaje, comprendiendo los fundamentos del diseño instruccional digital, los estándares de interoperabilidad educativa y las tecnologías emergentes en el desarrollo de entornos virtuales. Podrá integrar principios pedagógicos en el diseño técnico de plataformas, aplicaciones educativas y sistemas adaptativos de aprendizaje."
+    ],
+    "units": [
+      "Fundamentos del software educativo",
+      "Definición y clasificación del software educativo: tutoriales, simuladores, juegos y plataformas",
+      "Diseño instruccional digital: modelos ADDIE, SAM y Dick & Carey",
+      "Principios de usabilidad y experiencia de usuario (UX) en entornos educativos",
+      "Accesibilidad digital en software educativo: estándares WCAG y diseño universal",
+      "Arquitectura y estándares de sistemas de aprendizaje",
+      "Sistemas de gestión del aprendizaje (LMS): arquitectura, funciones y evaluación",
+      "Estándares de interoperabilidad: SCORM, xAPI (Tin Can) y IMS Learning Tools Interoperability",
+      "Arquitectura de microservicios aplicada a plataformas educativas escalables",
+      "Bases de datos educativas: diseño, estructura y analítica del aprendizaje (Learning Analytics)",
+      "Desarrollo de contenidos y objetos de aprendizaje",
+      "Objetos de aprendizaje reutilizables (OAR): diseño, metadatos y repositorios",
+      "Herramientas de autoría: Articulate, Adobe Captivate y H5P",
+      "Gamificación en el diseño de software educativo: mecánicas, dinámicas y estética",
+      "Realidad aumentada y virtual en entornos de aprendizaje: casos y herramientas",
+      "Sistemas adaptativos e inteligencia artificial en educación",
+      "Sistemas de tutoría inteligente (ITS): arquitectura y componentes",
+      "Aprendizaje adaptativo: algoritmos, modelos del estudiante y personalización",
+      "Procesamiento del lenguaje natural y chatbots educativos",
+      "Ética y privacidad en el diseño de software educativo con IA"
+    ]
+  },
+  "SDS-205": {
+    "name": "Sociología y Dinámicas Sociales",
+    "description": "Al finalizar la asignatura, el estudiante será capaz de analizar los fundamentos teóricos de la sociología y comprender las dinámicas sociales que configuran los contextos educativos, culturales y comunitarios. Podrá aplicar perspectivas sociológicas para interpretar fenómenos como la desigualdad, la diversidad, el poder y la transformación social, con el fin de diseñar intervenciones educativas contextualmente pertinentes y socialmente responsables.",
+    "objective": "Al finalizar la asignatura, el estudiante será capaz de analizar los fundamentos teóricos de la sociología y comprender las dinámicas sociales que configuran los contextos educativos, culturales y comunitarios. Podrá aplicar perspectivas sociológicas para interpretar fenómenos como la desigualdad, la diversidad, el poder y la transformación social, con el fin de diseñar intervenciones educativas contextualmente pertinentes y socialmente responsables.",
+    "competencies": [
+      "Al finalizar la asignatura, el estudiante será capaz de analizar los fundamentos teóricos de la sociología y comprender las dinámicas sociales que configuran los contextos educativos, culturales y comunitarios. Podrá aplicar perspectivas sociológicas para interpretar fenómenos como la desigualdad, la diversidad, el poder y la transformación social, con el fin de diseñar intervenciones educativas contextualmente pertinentes y socialmente responsables."
+    ],
+    "units": [
+      "Fundamentos de la sociología",
+      "Objeto de estudio, métodos y principales corrientes de la sociología",
+      "Durkheim, Weber y Marx: contribuciones clásicas a la comprensión social",
+      "Estructura social, instituciones y agencia: relaciones y tensiones",
+      "Socialización, identidad y construcción del sujeto social",
+      "Educación como fenómeno social",
+      "Sociología de la educación: Bourdieu, Bernstein y la reproducción social",
+      "Capital cultural, capital social y su relación con el acceso y éxito educativo",
+      "Desigualdad educativa: género, clase, etnia y territorio",
+      "Escuela como institución social: funciones manifiestas y latentes",
+      "Dinámicas sociales contemporáneas",
+      "Globalización, movilidad social y transformación del trabajo",
+      "Diversidad cultural, multiculturalismo e interculturalidad en educación",
+      "Movimientos sociales, ciudadanía activa y educación para la democracia",
+      "Redes sociales, virtualidad y nuevas formas de interacción y comunidad",
+      "Intervención educativa desde la perspectiva sociológica",
+      "Diagnóstico socioeducativo: métodos y herramientas para la comprensión del contexto",
+      "Proyectos de intervención comunitaria con enfoque social y educativo",
+      "Educación popular, pedagogía crítica y transformación social",
+      "Ética profesional, compromiso social y responsabilidad del educador"
+    ]
+  },
+  "IIN-206": {
+    "name": "Ingeniería de la Instrucción",
+    "description": "Al finalizar la asignatura, el estudiante será capaz de diseñar, desarrollar, implementar y evaluar sistemas instruccionales eficaces y eficientes, aplicando modelos sistemáticos de diseño instruccional en contextos educativos presenciales, híbridos y en línea. Podrá seleccionar estrategias, medios y tecnologías adecuados a los objetivos de aprendizaje, el perfil del estudiante y el contexto institucional, integrando criterios de calidad, accesibilidad e innovación pedagógica.",
+    "objective": "Al finalizar la asignatura, el estudiante será capaz de diseñar, desarrollar, implementar y evaluar sistemas instruccionales eficaces y eficientes, aplicando modelos sistemáticos de diseño instruccional en contextos educativos presenciales, híbridos y en línea. Podrá seleccionar estrategias, medios y tecnologías adecuados a los objetivos de aprendizaje, el perfil del estudiante y el contexto institucional, integrando criterios de calidad, accesibilidad e innovación pedagógica.",
+    "competencies": [
+      "Al finalizar la asignatura, el estudiante será capaz de diseñar, desarrollar, implementar y evaluar sistemas instruccionales eficaces y eficientes, aplicando modelos sistemáticos de diseño instruccional en contextos educativos presenciales, híbridos y en línea. Podrá seleccionar estrategias, medios y tecnologías adecuados a los objetivos de aprendizaje, el perfil del estudiante y el contexto institucional, integrando criterios de calidad, accesibilidad e innovación pedagógica."
+    ],
+    "units": [
+      "Fundamentos de la ingeniería instruccional",
+      "Definición, alcance y evolución del diseño instruccional como disciplina",
+      "Modelos clásicos de diseño instruccional: ADDIE, Dick & Carey y Gagne",
+      "Redacción de objetivos de aprendizaje: taxonomías de Bloom, Marzano y Webb",
+      "Diseño y desarrollo instruccional",
+      "Diseño del contenido instruccional: secuenciación, estructura y coherencia",
+      "Estrategias instruccionales activas: aprendizaje colaborativo, ABP y gamificación",
+      "Diseño de medios y materiales instruccionales: criterios pedagógicos y técnicos",
+      "Prototipado y desarrollo ágil de soluciones instruccionales (SAM, Design Sprint)",
+      "Implementación y gestión de la instrucción",
+      "Facilitación del aprendizaje en entornos presenciales, híbridos y en línea",
+      "Gestión de la interacción y la presencia docente en entornos virtuales",
+      "Comunicación instruccional: retroalimentación, andamiaje y scaffolding",
+      "Gestión de proyectos instruccionales: tiempos, recursos y equipos de trabajo",
+      "Evaluación y mejora continua del sistema instruccional",
+      "Evaluación formativa y sumativa del diseño instruccional: instrumentos y criterios",
+      "Innovación instruccional: tendencias, investigación aplicada y futuro de la disciplina"
+    ]
+  },
+  "DEE-301": {
+    "name": "Deontología y Ética del Ejercicio Profesional",
+    "description": "Al finalizar la asignatura, el estudiante será capaz de analizar los fundamentos filosóficos de la ética y la deontología profesional, aplicándolos al ejercicio responsable de su campo de trabajo. Podrá identificar dilemas éticos en contextos educativos, tecnológicos y sociales, desarrollar criterios de juicio moral fundamentados y proponer marcos de actuación profesional coherentes con los valores de equidad, justicia, integridad y responsabilidad social.",
+    "objective": "Al finalizar la asignatura, el estudiante será capaz de analizar los fundamentos filosóficos de la ética y la deontología profesional, aplicándolos al ejercicio responsable de su campo de trabajo. Podrá identificar dilemas éticos en contextos educativos, tecnológicos y sociales, desarrollar criterios de juicio moral fundamentados y proponer marcos de actuación profesional coherentes con los valores de equidad, justicia, integridad y responsabilidad social.",
+    "competencies": [
+      "Al finalizar la asignatura, el estudiante será capaz de analizar los fundamentos filosóficos de la ética y la deontología profesional, aplicándolos al ejercicio responsable de su campo de trabajo. Podrá identificar dilemas éticos en contextos educativos, tecnológicos y sociales, desarrollar criterios de juicio moral fundamentados y proponer marcos de actuación profesional coherentes con los valores de equidad, justicia, integridad y responsabilidad social."
+    ],
+    "units": [
+      "Fundamentos filosóficos de la ética",
+      "Ética, moral y deontología: definiciones, diferencias y relaciones",
+      "Corrientes éticas clásicas: utilitarismo, ética kantiana y ética de la virtud",
+      "Ética aplicada: del razonamiento filosófico a la práctica profesional",
+      "Ética del cuidado, ética dialógica y perspectivas contemporáneas",
+      "Deontología profesional y marcos normativos",
+      "Códigos deontológicos en las profesiones de la educación y el conocimiento",
+      "Derechos y deberes del profesional: responsabilidad, confidencialidad e integridad",
+      "Marco legal y normativo del ejercicio profesional en México",
+      "Responsabilidad civil, penal y ética en el ejercicio de las profesiones",
+      "Dilemas éticos en contextos contemporáneos",
+      "Ética en la investigación educativa: consentimiento, datos y autoría",
+      "Ética digital: privacidad, uso de inteligencia artificial y propiedad intelectual",
+      "Discriminación, equidad de género e inclusión como imperativos éticos",
+      "Conflictos de interés, corrupción y transparencia en instituciones educativas",
+      "Construcción de una práctica profesional ética",
+      "Desarrollo de la identidad ética profesional: valores, creencias y decisiones",
+      "Razonamiento moral y toma de decisiones ante dilemas profesionales",
+      "Comunidades de práctica ética: colegialidad, denuncia y responsabilidad compartida",
+      "Proyecto ético de vida profesional: coherencia entre valores y acción"
+    ]
+  },
+  "ONB-302": {
+    "name": "Neurodesarrollo a lo Largo del Ciclo Vital",
+    "description": "Al finalizar la asignatura, el estudiante será capaz de comprender los procesos de neurodesarrollo desde la gestación hasta la vejez, analizando los cambios estructurales y funcionales del sistema nervioso en cada etapa del ciclo vital. Podrá relacionar los hitos del neurodesarrollo con los procesos de aprendizaje, identificar factores de riesgo y protección, y diseñar intervenciones educativas diferenciadas y neurológicamente pertinentes para distintas poblaciones.",
+    "objective": "Al finalizar la asignatura, el estudiante será capaz de comprender los procesos de neurodesarrollo desde la gestación hasta la vejez, analizando los cambios estructurales y funcionales del sistema nervioso en cada etapa del ciclo vital. Podrá relacionar los hitos del neurodesarrollo con los procesos de aprendizaje, identificar factores de riesgo y protección, y diseñar intervenciones educativas diferenciadas y neurológicamente pertinentes para distintas poblaciones.",
+    "competencies": [
+      "Al finalizar la asignatura, el estudiante será capaz de comprender los procesos de neurodesarrollo desde la gestación hasta la vejez, analizando los cambios estructurales y funcionales del sistema nervioso en cada etapa del ciclo vital. Podrá relacionar los hitos del neurodesarrollo con los procesos de aprendizaje, identificar factores de riesgo y protección, y diseñar intervenciones educativas diferenciadas y neurológicamente pertinentes para distintas poblaciones."
+    ],
+    "units": [
+      "Neurodesarrollo prenatal e infancia temprana",
+      "Desarrollo embrionario y fetal del sistema nervioso central",
+      "Neuroplasticidad en la primera infancia: períodos sensibles y ventanas de oportunidad",
+      "Desarrollo sensoriomotor, lenguaje y cognición en los primeros tres años",
+      "Factores de riesgo y protección del neurodesarrollo en etapas tempranas",
+      "Desarrollo cerebral en la infancia y la adolescencia",
+      "Maduración prefrontal y su impacto en el control ejecutivo y la conducta",
+      "Desarrollo del lenguaje, la lectura y las matemáticas desde la neurociencia",
+      "Adolescencia: cambios cerebrales, toma de riesgos y regulación emocional",
+      "Trastornos del neurodesarrollo: TDAH, dislexia, TEA y sus implicaciones educativas",
+      "Neurodesarrollo en la adultez y el envejecimiento",
+      "Plasticidad cerebral en la adultez: aprendizaje y adaptación a lo largo de la vida",
+      "Cambios cognitivos normativos en el envejecimiento: memoria, velocidad y atención",
+      "Neurodegeneración y deterioro cognitivo: perspectivas preventivas y educativas",
+      "Reserva cognitiva, estimulación mental y envejecimiento activo",
+      "Aplicaciones educativas del neurodesarrollo",
+      "Diseño de ambientes de aprendizaje ajustados a las etapas del neurodesarrollo",
+      "Intervención temprana y programas de estimulación para poblaciones en riesgo",
+      "Educación inclusiva con base en el neurodesarrollo: atención a la diversidad",
+      "Evaluación neuroeducativa: instrumentos, límites y uso responsable"
+    ]
+  },
+  "PCA-303": {
+    "name": "Procesos de Aprendizaje",
+    "description": "Al finalizar la asignatura, el estudiante será capaz de comprender los principales procesos cognitivos, afectivos y sociales que intervienen en el aprendizaje humano, aplicando marcos teóricos actualizados al análisis y diseño de situaciones educativas. Podrá identificar los factores internos y externos que facilitan o dificultan el aprendizaje, y diseñar estrategias instruccionales coherentes con los mecanismos de adquisición, procesamiento, almacenamiento y transferencia del conocimiento.",
+    "objective": "Al finalizar la asignatura, el estudiante será capaz de comprender los principales procesos cognitivos, afectivos y sociales que intervienen en el aprendizaje humano, aplicando marcos teóricos actualizados al análisis y diseño de situaciones educativas. Podrá identificar los factores internos y externos que facilitan o dificultan el aprendizaje, y diseñar estrategias instruccionales coherentes con los mecanismos de adquisición, procesamiento, almacenamiento y transferencia del conocimiento.",
+    "competencies": [
+      "Al finalizar la asignatura, el estudiante será capaz de comprender los principales procesos cognitivos, afectivos y sociales que intervienen en el aprendizaje humano, aplicando marcos teóricos actualizados al análisis y diseño de situaciones educativas. Podrá identificar los factores internos y externos que facilitan o dificultan el aprendizaje, y diseñar estrategias instruccionales coherentes con los mecanismos de adquisición, procesamiento, almacenamiento y transferencia del conocimiento."
+    ],
+    "units": [
+      "Fundamentos cognitivos del aprendizaje",
+      "Procesamiento de la información: memoria sensorial, de trabajo y a largo plazo",
+      "Atención, percepción y su papel en la adquisición del conocimiento",
+      "Carga cognitiva: teoría, tipos e implicaciones para el diseño instruccional",
+      "Representación mental del conocimiento: esquemas, redes semánticas y modelos mentales",
+      "Aprendizaje, emoción y motivación",
+      "Emoción y cognición: interacciones y su impacto en el aprendizaje",
+      "Teorías de la motivación: autodeterminación, expectativa-valor y flow",
+      "Aprendizaje socioemocional: regulación emocional, empatía y colaboración",
+      "Creencias sobre el aprendizaje: mindset fijo vs. de crecimiento y sus efectos",
+      "Aprendizaje social y situado",
+      "Aprendizaje vicario, observacional y modelado: Bandura y la cognición social",
+      "Aprendizaje situado: contexto, comunidades de práctica y transferencia",
+      "Aprendizaje colaborativo: mecanismos, condiciones y diseño de actividades",
+      "Andamiaje, intersubjetividad y la zona de desarrollo próximo en la práctica",
+      "Aprendizaje profundo, transferencia e innovación",
+      "Aprendizaje superficial vs. profundo: condiciones y estrategias para promoverlo",
+      "Transferencia del aprendizaje: tipos, condiciones y estrategias de facilitación",
+      "Aprendizaje transformador: Mezirow y la revisión crítica de supuestos",
+      "Aprendizaje a lo largo de la vida: hábitos, disposiciones y entornos favorables"
+    ]
+  },
+  "AEV-304": {
+    "name": "Diseño de ecosistemas virtuales educativos",
+    "description": "Al finalizar la asignatura, el estudiante será capaz de diseñar ecosistemas virtuales de aprendizaje integrales, articulando plataformas, herramientas digitales, recursos y estrategias pedagógicas en entornos coherentes y centrados en el estudiante. Podrá evaluar la calidad de entornos virtuales con criterios pedagógicos, tecnológicos y de accesibilidad, y construir experiencias de aprendizaje en línea que promuevan la autonomía, la colaboración y el pensamiento crítico.",
+    "objective": "Al finalizar la asignatura, el estudiante será capaz de diseñar ecosistemas virtuales de aprendizaje integrales, articulando plataformas, herramientas digitales, recursos y estrategias pedagógicas en entornos coherentes y centrados en el estudiante. Podrá evaluar la calidad de entornos virtuales con criterios pedagógicos, tecnológicos y de accesibilidad, y construir experiencias de aprendizaje en línea que promuevan la autonomía, la colaboración y el pensamiento crítico.",
+    "competencies": [
+      "Al finalizar la asignatura, el estudiante será capaz de diseñar ecosistemas virtuales de aprendizaje integrales, articulando plataformas, herramientas digitales, recursos y estrategias pedagógicas en entornos coherentes y centrados en el estudiante. Podrá evaluar la calidad de entornos virtuales con criterios pedagógicos, tecnológicos y de accesibilidad, y construir experiencias de aprendizaje en línea que promuevan la autonomía, la colaboración y el pensamiento crítico."
+    ],
+    "units": [
+      "Fundamentos del ecosistema virtual de aprendizaje",
+      "Concepto de ecosistema digital educativo: componentes, relaciones y sinergia",
+      "Evolución de los entornos virtuales: del LMS al ecosistema personal de aprendizaje (PLE)",
+      "Pedagogía en línea: principios de presencia cognitiva, social y docente (Garrison)",
+      "Modelos de calidad para entornos virtuales: Quality Matters, CIPP y modelos de evaluación",
+      "Diseño de experiencias de aprendizaje en línea",
+      "Diseño instruccional para eLearning: UDL, accesibilidad y diseño universal",
+      "Estructura y secuenciación de cursos en línea: módulos, microaprendizaje y rutas adaptativas",
+      "Diseño de actividades interactivas: foros, wikis, simulaciones y proyectos colaborativos",
+      "Retroalimentación asíncrona y síncrona en entornos virtuales: estrategias y herramientas",
+      "Herramientas y tecnologías del ecosistema virtual",
+      "Plataformas LMS: Moodle, Canvas, Blackboard y comparativa funcional",
+      "Herramientas de videoconferencia, colaboración y cocreación digital",
+      "Recursos educativos abiertos (REA): curaduría, creación y licenciamiento Creative Commons",
+      "Analítica del aprendizaje (Learning Analytics): seguimiento, visualización y toma de decisiones",
+      "Evaluación, mejora e innovación del ecosistema virtual",
+      "Detección y reducción de brechas digitales en el diseño de ecosistemas inclusivos",
+      "Innovación pedagógica en entornos virtuales: gamificación, storytelling y realidad extendida",
+      "Tendencias emergentes: metaverso educativo, IA generativa y aprendizaje inmersivo"
+    ]
+  },
+  "GPS-305": {
+    "name": "Historia y Poder en la Educación",
+    "description": "Al finalizar la asignatura, el estudiante será capaz de analizar el desarrollo histórico de los sistemas educativos y las relaciones de poder que los han configurado, comprendiendo cómo las políticas, ideologías y estructuras sociales han moldeado las prácticas y finalidades de la educación. Podrá adoptar una perspectiva crítica e históricamente fundamentada para interpretar los debates educativos contemporáneos y proponer lecturas emancipadoras de la práctica pedagógica.",
+    "objective": "Al finalizar la asignatura, el estudiante será capaz de analizar el desarrollo histórico de los sistemas educativos y las relaciones de poder que los han configurado, comprendiendo cómo las políticas, ideologías y estructuras sociales han moldeado las prácticas y finalidades de la educación. Podrá adoptar una perspectiva crítica e históricamente fundamentada para interpretar los debates educativos contemporáneos y proponer lecturas emancipadoras de la práctica pedagógica.",
+    "competencies": [
+      "Al finalizar la asignatura, el estudiante será capaz de analizar el desarrollo histórico de los sistemas educativos y las relaciones de poder que los han configurado, comprendiendo cómo las políticas, ideologías y estructuras sociales han moldeado las prácticas y finalidades de la educación. Podrá adoptar una perspectiva crítica e históricamente fundamentada para interpretar los debates educativos contemporáneos y proponer lecturas emancipadoras de la práctica pedagógica."
+    ],
+    "units": [
+      "Historia de la educación: perspectivas y métodos",
+      "Educación en las civilizaciones antiguas: Grecia, Roma y Mesoamérica prehispánica",
+      "Educación en el siglo XIX: liberalismo, positivismo y construcción del Estado-nación",
+      "Poder, ideología y sistemas educativos en el siglo XX",
+      "Educación, hegemonía y reproducción social: Gramsci, Althusser y Bourdieu",
+      "Reformas educativas del siglo XX en México: historia, tensiones y actores",
+      "Educación y movimientos sociales: luchas magisteriales y resistencia pedagógica",
+      "Políticas educativas, globalización y neoliberalismo",
+      "Organismos internacionales y su influencia en la política educativa: BM, OCDE y UNESCO",
+      "Neoliberalismo y educación: estandarización, evaluación y privatización",
+      "Reforma educativa en México: análisis crítico de los cambios recientes",
+      "Educación como derecho versus educación como mercancía: debates contemporáneos",
+      "Hacia una pedagogía crítica e históricamente situada",
+      "Freire y la pedagogía del oprimido: liberación, diálogo y praxis",
+      "Pedagogía crítica latinoamericana: referentes, propuestas y experiencias",
+      "Descolonización del conocimiento y educación intercultural crítica",
+      "Historia y utopía: el papel del educador ante los desafíos del presente"
+    ]
+  },
+  "DGM-306": {
+    "name": "Diseño y Gestión de Mediadores Pedagógicos",
+    "description": "Al finalizar la asignatura, el estudiante será capaz de diseñar, seleccionar, producir y gestionar mediadores pedagógicos —materiales, recursos, herramientas y ambientes— que faciliten la construcción del conocimiento y potencien los procesos de enseñanza-aprendizaje en contextos presenciales, híbridos y virtuales. Podrá evaluar la pertinencia pedagógica, técnica y contextual de los mediadores, y articular su uso con objetivos de aprendizaje, estrategias didácticas y criterios de inclusión y accesibilidad.",
+    "objective": "Al finalizar la asignatura, el estudiante será capaz de diseñar, seleccionar, producir y gestionar mediadores pedagógicos —materiales, recursos, herramientas y ambientes— que faciliten la construcción del conocimiento y potencien los procesos de enseñanza-aprendizaje en contextos presenciales, híbridos y virtuales. Podrá evaluar la pertinencia pedagógica, técnica y contextual de los mediadores, y articular su uso con objetivos de aprendizaje, estrategias didácticas y criterios de inclusión y accesibilidad.",
+    "competencies": [
+      "Al finalizar la asignatura, el estudiante será capaz de diseñar, seleccionar, producir y gestionar mediadores pedagógicos —materiales, recursos, herramientas y ambientes— que faciliten la construcción del conocimiento y potencien los procesos de enseñanza-aprendizaje en contextos presenciales, híbridos y virtuales. Podrá evaluar la pertinencia pedagógica, técnica y contextual de los mediadores, y articular su uso con objetivos de aprendizaje, estrategias didácticas y criterios de inclusión y accesibilidad."
+    ],
+    "units": [
+      "Fundamentos de la mediación pedagógica",
+      "Concepto de mediador pedagógico: definición, tipos y funciones en el aprendizaje",
+      "Mediación cultural y cognitiva: Vygotsky, Feuerstein y la mediación como andamiaje",
+      "Criterios de selección de mediadores: pertinencia pedagógica, contextual y técnica",
+      "Taxonomías y clasificaciones de materiales y recursos educativos",
+      "Diseño y producción de mediadores pedagógicos",
+      "Principios del diseño multimedia para el aprendizaje: Mayer y la teoría cognitiva",
+      "Producción de materiales audiovisuales educativos: guión, grabación y edición básica",
+      "Diseño de materiales impresos y digitales: estructura, legibilidad y coherencia pedagógica",
+      "Infografías, mapas conceptuales y organizadores gráficos como mediadores visuales",
+      "Gestión de recursos educativos abiertos y digitales",
+      "Repositorios de recursos educativos abiertos (REA): búsqueda, evaluación y curaduría",
+      "Licencias Creative Commons y uso ético de recursos digitales en educación",
+      "Gestión de contenidos en plataformas LMS: organización, metadatos y accesibilidad",
+      "Herramientas de autoría para la creación de recursos interactivos: H5P, Genially y Canva",
+      "Evaluación y mejora de mediadores pedagógicos",
+      "Criterios e instrumentos para evaluar la calidad pedagógica de un mediador",
+      "Pilotaje y retroalimentación de materiales educativos: metodología y análisis",
+      "Accesibilidad en el diseño de materiales: pautas WCAG y diseño universal",
+      "Tendencias en mediación pedagógica: IA generativa, realidad aumentada y materiales adaptativos"
+    ]
+  },
+  "NER-401": {
+    "name": "Desarrollo Socioemocional y Regulación Cognitiva",
+    "description": "Al finalizar el curso, el estudiante comprenderá los fundamentos neurobiológicos y psicológicos del desarrollo socioemocional a lo largo del ciclo vital, identificará los mecanismos de regulación cognitiva y emocional que inciden en el aprendizaje, diseñará intervenciones pedagógicas orientadas al fortalecimiento de competencias socioemocionales en el aula, y aplicará estrategias basadas en evidencia para crear entornos educativos que favorezcan el bienestar, la autorregulación y el desarrollo integral del estudiante.",
+    "objective": "Al finalizar el curso, el estudiante comprenderá los fundamentos neurobiológicos y psicológicos del desarrollo socioemocional a lo largo del ciclo vital, identificará los mecanismos de regulación cognitiva y emocional que inciden en el aprendizaje, diseñará intervenciones pedagógicas orientadas al fortalecimiento de competencias socioemocionales en el aula, y aplicará estrategias basadas en evidencia para crear entornos educativos que favorezcan el bienestar, la autorregulación y el desarrollo integral del estudiante.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante comprenderá los fundamentos neurobiológicos y psicológicos del desarrollo socioemocional a lo largo del ciclo vital, identificará los mecanismos de regulación cognitiva y emocional que inciden en el aprendizaje, diseñará intervenciones pedagógicas orientadas al fortalecimiento de competencias socioemocionales en el aula, y aplicará estrategias basadas en evidencia para crear entornos educativos que favorezcan el bienestar, la autorregulación y el desarrollo integral del estudiante."
+    ],
+    "units": [
+      "1. Fundamentos Neurobiológicos del Desarrollo Socioemocional",
+      "2. Teorías del Desarrollo Socioemocional",
+      "3. Inteligencia Emocional y Competencias Socioemocionales",
+      "4. Regulación Cognitiva y Funciones Ejecutivas",
+      "5. Motivación, Emoción y Rendimiento Académico",
+      "6. Clima de Aula, Vínculo Pedagógico y Bienestar Escolar",
+      "7. Intervenciones Pedagógicas Socioemocionales Basadas en Evidencia",
+      "8. Casos Especiales y Diversidad en el Desarrollo Socioemocional"
+    ]
+  },
+  "PCA-402": {
+    "name": "Procesos Cognitivos en el Aula",
+    "description": "Al finalizar el curso, el estudiante comprenderá los principales procesos cognitivos que intervienen en el aprendizaje escolar —atención, percepción, memoria, lenguaje y pensamiento—, aplicará los fundamentos de la psicología cognitiva y la neuroeducación al diseño de situaciones de aprendizaje que respondan a cómo aprende el cerebro, y desarrollará estrategias pedagógicas que potencien la memoria, la comprensión profunda, el pensamiento crítico y la transferencia del conocimiento en distintos contextos educativos.",
+    "objective": "Al finalizar el curso, el estudiante comprenderá los principales procesos cognitivos que intervienen en el aprendizaje escolar —atención, percepción, memoria, lenguaje y pensamiento—, aplicará los fundamentos de la psicología cognitiva y la neuroeducación al diseño de situaciones de aprendizaje que respondan a cómo aprende el cerebro, y desarrollará estrategias pedagógicas que potencien la memoria, la comprensión profunda, el pensamiento crítico y la transferencia del conocimiento en distintos contextos educativos.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante comprenderá los principales procesos cognitivos que intervienen en el aprendizaje escolar —atención, percepción, memoria, lenguaje y pensamiento—, aplicará los fundamentos de la psicología cognitiva y la neuroeducación al diseño de situaciones de aprendizaje que respondan a cómo aprende el cerebro, y desarrollará estrategias pedagógicas que potencien la memoria, la comprensión profunda, el pensamiento crítico y la transferencia del conocimiento en distintos contextos educativos."
+    ],
+    "units": [
+      "1. La Cognición como Base del Aprendizaje Escolar",
+      "2. Atención y Percepción en el Contexto Escolar",
+      "3. Memoria y Aprendizaje",
+      "4. Comprensión Lectora y Lenguaje en el Aula",
+      "5. Pensamiento, Razonamiento y Resolución de Problemas",
+      "6. Metacognición y Aprendizaje Autorregulado",
+      "7. Diferencias Individuales en la Cognición",
+      "8. Aplicaciones en el Diseño de Experiencias de Aprendizaje"
+    ]
+  },
+  "DMD-403": {
+    "name": "Gamificación",
+    "description": "Al finalizar el curso, el estudiante comprenderá los fundamentos psicológicos y pedagógicos de la gamificación y el aprendizaje basado en juegos, diseñará experiencias de aprendizaje gamificadas que motiven, comprometan y potencien el logro educativo, aplicará las mecánicas, dinámicas y estéticas del juego al diseño curricular en distintos niveles y contextos educativos, y evaluará críticamente la pertinencia, los alcances y las limitaciones de la gamificación como estrategia pedagógica.",
+    "objective": "Al finalizar el curso, el estudiante comprenderá los fundamentos psicológicos y pedagógicos de la gamificación y el aprendizaje basado en juegos, diseñará experiencias de aprendizaje gamificadas que motiven, comprometan y potencien el logro educativo, aplicará las mecánicas, dinámicas y estéticas del juego al diseño curricular en distintos niveles y contextos educativos, y evaluará críticamente la pertinencia, los alcances y las limitaciones de la gamificación como estrategia pedagógica.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante comprenderá los fundamentos psicológicos y pedagógicos de la gamificación y el aprendizaje basado en juegos, diseñará experiencias de aprendizaje gamificadas que motiven, comprometan y potencien el logro educativo, aplicará las mecánicas, dinámicas y estéticas del juego al diseño curricular en distintos niveles y contextos educativos, y evaluará críticamente la pertinencia, los alcances y las limitaciones de la gamificación como estrategia pedagógica."
+    ],
+    "units": [
+      "1. Juego, Aprendizaje y Educación: Fundamentos Conceptuales",
+      "2. Psicología de la Motivación y la Mecánica del Juego",
+      "3. El Marco MDA: Mecánicas, Dinámicas y Estéticas",
+      "4. Diseño de Experiencias Gamificadas: Proceso y Herramientas",
+      "5. Herramientas Digitales para la Gamificación Educativa",
+      "6. Gamificación por Nivel Educativo y Área de Conocimiento",
+      "7. Evaluación dentro de la Gamificación",
+      "8. Proyecto Integrador de Diseño Gamificado"
+    ]
+  },
+  "PAD-404": {
+    "name": "Producción de Activos Digitales de Aprendizaje",
+    "description": "Al finalizar el curso, el estudiante producirá activos digitales de aprendizaje de calidad técnica y pedagógica —videos, podcasts, infografías, presentaciones interactivas, objetos de aprendizaje y recursos multimedia—, aplicará los principios del aprendizaje multimedia y el diseño instruccional al proceso de producción, utilizará con criterio las herramientas de creación digital disponibles, y construirá un portafolio de recursos educativos digitales originales listos para su implementación en entornos de aprendizaje presenciales, híbridos y en línea.",
+    "objective": "Al finalizar el curso, el estudiante producirá activos digitales de aprendizaje de calidad técnica y pedagógica —videos, podcasts, infografías, presentaciones interactivas, objetos de aprendizaje y recursos multimedia—, aplicará los principios del aprendizaje multimedia y el diseño instruccional al proceso de producción, utilizará con criterio las herramientas de creación digital disponibles, y construirá un portafolio de recursos educativos digitales originales listos para su implementación en entornos de aprendizaje presenciales, híbridos y en línea.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante producirá activos digitales de aprendizaje de calidad técnica y pedagógica —videos, podcasts, infografías, presentaciones interactivas, objetos de aprendizaje y recursos multimedia—, aplicará los principios del aprendizaje multimedia y el diseño instruccional al proceso de producción, utilizará con criterio las herramientas de creación digital disponibles, y construirá un portafolio de recursos educativos digitales originales listos para su implementación en entornos de aprendizaje presenciales, híbridos y en línea."
+    ],
+    "units": [
+      "1. El Ecosistema de los Recursos Educativos Digitales",
+      "2. Principios del Diseño Instruccional para Medios Digitales",
+      "3. Diseño Visual y Comunicación Gráfica en Educación",
+      "4. Producción de Video Educativo",
+      "5. Producción de Podcast y Audio Educativo",
+      "6. Objetos de Aprendizaje Interactivos",
+      "7. Gestión y Distribución de Activos en Plataformas LMS",
+      "8. Portafolio Digital de Activos de Aprendizaje"
+    ]
+  },
+  "ETE-405": {
+    "name": "Fundamentos Filosóficos de la Pedagogía",
+    "description": "Al finalizar el curso, el estudiante comprenderá las corrientes filosóficas que han fundamentado los grandes proyectos educativos de la humanidad, analizará críticamente las concepciones del ser humano, el conocimiento, la sociedad y la educación en los principales sistemas filosóficos, identificará la influencia del pensamiento filosófico en los modelos pedagógicos vigentes, y desarrollará una postura filosófica propia que oriente sus decisiones como docente y agente educativo.",
+    "objective": "Al finalizar el curso, el estudiante comprenderá las corrientes filosóficas que han fundamentado los grandes proyectos educativos de la humanidad, analizará críticamente las concepciones del ser humano, el conocimiento, la sociedad y la educación en los principales sistemas filosóficos, identificará la influencia del pensamiento filosófico en los modelos pedagógicos vigentes, y desarrollará una postura filosófica propia que oriente sus decisiones como docente y agente educativo.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante comprenderá las corrientes filosóficas que han fundamentado los grandes proyectos educativos de la humanidad, analizará críticamente las concepciones del ser humano, el conocimiento, la sociedad y la educación en los principales sistemas filosóficos, identificará la influencia del pensamiento filosófico en los modelos pedagógicos vigentes, y desarrollará una postura filosófica propia que oriente sus decisiones como docente y agente educativo."
+    ],
+    "units": [
+      "1. Filosofía y Educación: Relaciones Fundamentales",
+      "2. El Pensamiento Filosófico Clásico y la Educación",
+      "3. El Humanismo Renacentista y la Ilustración",
+      "4. El Idealismo, el Marxismo y la Pedagogía del Siglo XIX",
+      "5. El Pragmatismo y la Escuela Nueva",
+      "6. El Existencialismo, el Personalismo y la Fenomenología",
+      "7. El Pensamiento Crítico y la Pedagogía Latinoamericana",
+      "8. Filosofía de la Educación en el Siglo XXI"
+    ]
+  },
+  "PEG-406": {
+    "name": "Política, Estructura y Gestión del Sistema Educativo",
+    "description": "Al finalizar el curso, el estudiante comprenderá la estructura, el marco normativo y los niveles de gobierno del Sistema Educativo Nacional, analizará las principales políticas educativas en México desde una perspectiva histórica y comparada, evaluará los mecanismos de gestión escolar y su impacto en la calidad y la equidad educativa, y desarrollará una visión crítica del papel del Estado, la sociedad civil y los actores internacionales en la configuración de la educación pública en México.",
+    "objective": "Al finalizar el curso, el estudiante comprenderá la estructura, el marco normativo y los niveles de gobierno del Sistema Educativo Nacional, analizará las principales políticas educativas en México desde una perspectiva histórica y comparada, evaluará los mecanismos de gestión escolar y su impacto en la calidad y la equidad educativa, y desarrollará una visión crítica del papel del Estado, la sociedad civil y los actores internacionales en la configuración de la educación pública en México.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante comprenderá la estructura, el marco normativo y los niveles de gobierno del Sistema Educativo Nacional, analizará las principales políticas educativas en México desde una perspectiva histórica y comparada, evaluará los mecanismos de gestión escolar y su impacto en la calidad y la equidad educativa, y desarrollará una visión crítica del papel del Estado, la sociedad civil y los actores internacionales en la configuración de la educación pública en México."
+    ],
+    "units": [
+      "1. El Sistema Educativo como Objeto de Análisis",
+      "2. Estructura del Sistema Educativo Nacional en México",
+      "3. Historia de la Política Educativa en México",
+      "4. Política Educativa Contemporánea en México",
+      "5. Organismos Internacionales y Educación",
+      "6. Gestión Escolar y Organización de la Escuela",
+      "7. Financiamiento, Evaluación y Rendición de Cuentas",
+      "8. Desafíos y Perspectivas del Sistema Educativo Mexicano"
+    ]
+  },
+  "GPI-501": {
+    "name": "Gestión del Posicionamiento e Identidad Institucional",
+    "description": "Al finalizar el curso, el estudiante analizará los componentes que configuran la identidad y el posicionamiento de una institución educativa, diseñará estrategias de comunicación y gestión de marca institucional fundamentadas en principios de marketing educativo, y evaluará el impacto de la identidad organizacional en la cultura escolar, la matrícula y la vinculación con la comunidad.",
+    "objective": "Al finalizar el curso, el estudiante analizará los componentes que configuran la identidad y el posicionamiento de una institución educativa, diseñará estrategias de comunicación y gestión de marca institucional fundamentadas en principios de marketing educativo, y evaluará el impacto de la identidad organizacional en la cultura escolar, la matrícula y la vinculación con la comunidad.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante analizará los componentes que configuran la identidad y el posicionamiento de una institución educativa, diseñará estrategias de comunicación y gestión de marca institucional fundamentadas en principios de marketing educativo, y evaluará el impacto de la identidad organizacional en la cultura escolar, la matrícula y la vinculación con la comunidad."
+    ],
+    "units": [
+      "1. Identidad institucional: fundamentos y componentes",
+      "2. Posicionamiento estratégico en educación",
+      "3. Comunicación institucional y presencia digital",
+      "4. Diagnóstico, evaluación y mejora del posicionamiento"
+    ]
+  },
+  "PME-502": {
+    "name": "Motivación y Emoción en el Aula",
+    "description": "Al finalizar el curso, el estudiante comprenderá los fundamentos neurobiológicos y psicológicos de la motivación y la emoción, analizará su impacto en los procesos de aprendizaje, y diseñará intervenciones educativas que potencien el compromiso, la autorregulación emocional y la motivación intrínseca de los estudiantes en distintos niveles y contextos educativos.",
+    "objective": "Al finalizar el curso, el estudiante comprenderá los fundamentos neurobiológicos y psicológicos de la motivación y la emoción, analizará su impacto en los procesos de aprendizaje, y diseñará intervenciones educativas que potencien el compromiso, la autorregulación emocional y la motivación intrínseca de los estudiantes en distintos niveles y contextos educativos.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante comprenderá los fundamentos neurobiológicos y psicológicos de la motivación y la emoción, analizará su impacto en los procesos de aprendizaje, y diseñará intervenciones educativas que potencien el compromiso, la autorregulación emocional y la motivación intrínseca de los estudiantes en distintos niveles y contextos educativos."
+    ],
+    "units": [
+      "1. Bases neurobiológicas de la motivación y la emoción",
+      "2. Teorías psicológicas de la motivación aplicadas a la educación",
+      "3. Regulación emocional y competencia socioemocional en el aula",
+      "4. Diseño de intervenciones motivacionales y emocionales"
+    ]
+  },
+  "DRC-503": {
+    "name": "Diseño y Reingeniería Curricular Contemporánea",
+    "description": "Al finalizar el curso, el estudiante aplicará los fundamentos teóricos y metodológicos del diseño curricular para construir, evaluar y rediseñar planes y programas de estudio, integrará perspectivas críticas, interdisciplinares y basadas en competencias, y producirá propuestas curriculares pertinentes, coherentes y alineadas con las demandas educativas contemporáneas.",
+    "objective": "Al finalizar el curso, el estudiante aplicará los fundamentos teóricos y metodológicos del diseño curricular para construir, evaluar y rediseñar planes y programas de estudio, integrará perspectivas críticas, interdisciplinares y basadas en competencias, y producirá propuestas curriculares pertinentes, coherentes y alineadas con las demandas educativas contemporáneas.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante aplicará los fundamentos teóricos y metodológicos del diseño curricular para construir, evaluar y rediseñar planes y programas de estudio, integrará perspectivas críticas, interdisciplinares y basadas en competencias, y producirá propuestas curriculares pertinentes, coherentes y alineadas con las demandas educativas contemporáneas."
+    ],
+    "units": [
+      "1. Fundamentos teóricos del currículo",
+      "2. Diseño curricular por competencias",
+      "3. Metodología para el diseño y la evaluación curricular",
+      "4. Currículo contemporáneo: interdisciplina, tecnología y diversidad"
+    ]
+  },
+  "ITC-504": {
+    "name": "Inglés I",
+    "description": "Al finalizar el curso, el estudiante comprenderá y producirá textos y conversaciones en inglés de nivel A2 del Marco Común Europeo de Referencia, manejará vocabulario y estructuras gramaticales fundamentales para comunicarse en situaciones cotidianas y académicas básicas, y desarrollará estrategias de aprendizaje autónomo de la lengua inglesa orientadas a su uso en contextos educativos y profesionales.",
+    "objective": "Al finalizar el curso, el estudiante comprenderá y producirá textos y conversaciones en inglés de nivel A2 del Marco Común Europeo de Referencia, manejará vocabulario y estructuras gramaticales fundamentales para comunicarse en situaciones cotidianas y académicas básicas, y desarrollará estrategias de aprendizaje autónomo de la lengua inglesa orientadas a su uso en contextos educativos y profesionales.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante comprenderá y producirá textos y conversaciones en inglés de nivel A2 del Marco Común Europeo de Referencia, manejará vocabulario y estructuras gramaticales fundamentales para comunicarse en situaciones cotidianas y académicas básicas, y desarrollará estrategias de aprendizaje autónomo de la lengua inglesa orientadas a su uso en contextos educativos y profesionales."
+    ],
+    "units": [
+      "1. Comunicación básica y presentación personal",
+      "2. Presente simple y vocabulario temático",
+      "3. Pasado simple y comunicación en contextos cotidianos",
+      "4. Lengua inglesa en contextos educativos y profesionales"
+    ]
+  },
+  "ECC-505": {
+    "name": "Epistemología y Construcción del Conocimiento",
+    "description": "Al finalizar el curso, el estudiante analizará los fundamentos epistemológicos de las ciencias de la educación, comprenderá los debates sobre la naturaleza, los límites y la validación del conocimiento científico, y aplicará una postura epistemológica fundamentada al diseño y la evaluación crítica de investigaciones educativas propias y ajenas.",
+    "objective": "Al finalizar el curso, el estudiante analizará los fundamentos epistemológicos de las ciencias de la educación, comprenderá los debates sobre la naturaleza, los límites y la validación del conocimiento científico, y aplicará una postura epistemológica fundamentada al diseño y la evaluación crítica de investigaciones educativas propias y ajenas.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante analizará los fundamentos epistemológicos de las ciencias de la educación, comprenderá los debates sobre la naturaleza, los límites y la validación del conocimiento científico, y aplicará una postura epistemológica fundamentada al diseño y la evaluación crítica de investigaciones educativas propias y ajenas."
+    ],
+    "units": [
+      "1. Fundamentos de la epistemología",
+      "2. Epistemología de las ciencias sociales y la educación",
+      "3. Construcción del conocimiento científico en educación",
+      "4. Epistemología aplicada a la práctica educativa"
+    ]
+  },
+  "MJD-506": {
+    "name": "Marco Jurídico y Derechos Fundamentales en Educación",
+    "description": "Al finalizar el curso, el estudiante comprenderá el marco constitucional, legal e internacional que regula el derecho a la educación, identificará los derechos fundamentales de los sujetos educativos y las obligaciones del Estado y las instituciones, y aplicará este conocimiento jurídico al análisis de situaciones educativas reales con criterios de justicia, equidad y legalidad.",
+    "objective": "Al finalizar el curso, el estudiante comprenderá el marco constitucional, legal e internacional que regula el derecho a la educación, identificará los derechos fundamentales de los sujetos educativos y las obligaciones del Estado y las instituciones, y aplicará este conocimiento jurídico al análisis de situaciones educativas reales con criterios de justicia, equidad y legalidad.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante comprenderá el marco constitucional, legal e internacional que regula el derecho a la educación, identificará los derechos fundamentales de los sujetos educativos y las obligaciones del Estado y las instituciones, y aplicará este conocimiento jurídico al análisis de situaciones educativas reales con criterios de justicia, equidad y legalidad."
+    ],
+    "units": [
+      "1. El derecho a la educación: marco constitucional e internacional",
+      "2. Derechos fundamentales de los sujetos educativos",
+      "3. Responsabilidad jurídica en la institución educativa",
+      "4. Legislación educativa contemporánea y desafíos jurídicos"
+    ]
+  },
+  "MNG-601": {
+    "name": "Modelos de Negocio y Gestión de la Innovación",
+    "description": "Al finalizar el curso, el estudiante analizará modelos de negocio en el sector educativo y de impacto social, aplicará marcos de gestión de la innovación al desarrollo y escalamiento de proyectos educativos, y diseñará propuestas de valor sostenibles que integren impacto pedagógico, viabilidad financiera y pertinencia social en distintos contextos y modalidades.",
+    "objective": "Al finalizar el curso, el estudiante analizará modelos de negocio en el sector educativo y de impacto social, aplicará marcos de gestión de la innovación al desarrollo y escalamiento de proyectos educativos, y diseñará propuestas de valor sostenibles que integren impacto pedagógico, viabilidad financiera y pertinencia social en distintos contextos y modalidades.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante analizará modelos de negocio en el sector educativo y de impacto social, aplicará marcos de gestión de la innovación al desarrollo y escalamiento de proyectos educativos, y diseñará propuestas de valor sostenibles que integren impacto pedagógico, viabilidad financiera y pertinencia social en distintos contextos y modalidades."
+    ],
+    "units": [
+      "1. Fundamentos de los modelos de negocio",
+      "2. Innovación: tipos, procesos y ecosistemas",
+      "3. Viabilidad financiera y sostenibilidad del proyecto educativo",
+      "4. Escalamiento y gestión del cambio en innovación educativa"
+    ]
+  },
+  "NDC-602": {
+    "name": "Variabilidad Neurocognitiva",
+    "description": "Al finalizar el curso, el estudiante comprenderá la naturaleza y los alcances de la variabilidad neurocognitiva humana, analizará los perfiles cognitivos de las principales condiciones de neurodiversidad con base en evidencia científica, y diseñará estrategias de intervención educativa que respondan a la heterogeneidad neurocognitiva con rigor, equidad y perspectiva de derechos.",
+    "objective": "Al finalizar el curso, el estudiante comprenderá la naturaleza y los alcances de la variabilidad neurocognitiva humana, analizará los perfiles cognitivos de las principales condiciones de neurodiversidad con base en evidencia científica, y diseñará estrategias de intervención educativa que respondan a la heterogeneidad neurocognitiva con rigor, equidad y perspectiva de derechos.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante comprenderá la naturaleza y los alcances de la variabilidad neurocognitiva humana, analizará los perfiles cognitivos de las principales condiciones de neurodiversidad con base en evidencia científica, y diseñará estrategias de intervención educativa que respondan a la heterogeneidad neurocognitiva con rigor, equidad y perspectiva de derechos."
+    ],
+    "units": [
+      "1. Fundamentos de la variabilidad neurocognitiva",
+      "2. Perfil neurocognitivo del TDAH y los trastornos del aprendizaje",
+      "3. Perfil neurocognitivo del espectro autista y las altas capacidades",
+      "4. Respuesta educativa a la variabilidad neurocognitiva"
+    ]
+  },
+  "MIS-603": {
+    "name": "Investigación Socioeducativa",
+    "description": "Al finalizar el curso, el estudiante diseñará y ejecutará proyectos de investigación socioeducativa con enfoque cualitativo, cuantitativo o mixto, aplicará métodos y técnicas de recolección y análisis de datos pertinentes al estudio de fenómenos educativos en contexto, y comunicará los hallazgos con rigor académico y compromiso ético con las comunidades investigadas.",
+    "objective": "Al finalizar el curso, el estudiante diseñará y ejecutará proyectos de investigación socioeducativa con enfoque cualitativo, cuantitativo o mixto, aplicará métodos y técnicas de recolección y análisis de datos pertinentes al estudio de fenómenos educativos en contexto, y comunicará los hallazgos con rigor académico y compromiso ético con las comunidades investigadas.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante diseñará y ejecutará proyectos de investigación socioeducativa con enfoque cualitativo, cuantitativo o mixto, aplicará métodos y técnicas de recolección y análisis de datos pertinentes al estudio de fenómenos educativos en contexto, y comunicará los hallazgos con rigor académico y compromiso ético con las comunidades investigadas."
+    ],
+    "units": [
+      "1. Fundamentos de la investigación socioeducativa",
+      "2. Diseño de investigación cuantitativa en educación",
+      "3. Diseño de investigación cualitativa en educación",
+      "4. Ética, escritura y comunicación de la investigación"
+    ]
+  },
+  "ITC-604": {
+    "name": "Inglés II",
+    "description": "Al finalizar el curso, el estudiante consolidará y ampliará las competencias comunicativas en inglés del nivel B1 del Marco Común Europeo de Referencia, comprenderá y producirá textos y conversaciones sobre temas familiares y de interés profesional educativo, y utilizará el inglés como herramienta de acceso a fuentes académicas, recursos digitales y comunicación profesional en su campo.",
+    "objective": "Al finalizar el curso, el estudiante consolidará y ampliará las competencias comunicativas en inglés del nivel B1 del Marco Común Europeo de Referencia, comprenderá y producirá textos y conversaciones sobre temas familiares y de interés profesional educativo, y utilizará el inglés como herramienta de acceso a fuentes académicas, recursos digitales y comunicación profesional en su campo.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante consolidará y ampliará las competencias comunicativas en inglés del nivel B1 del Marco Común Europeo de Referencia, comprenderá y producirá textos y conversaciones sobre temas familiares y de interés profesional educativo, y utilizará el inglés como herramienta de acceso a fuentes académicas, recursos digitales y comunicación profesional en su campo."
+    ],
+    "units": [
+      "1. Habilidades receptivas en el nivel B1: comprensión auditiva y lectora",
+      "2. Tiempos verbales complejos y expresión de ideas",
+      "3. Producción oral e interacción en el nivel B1",
+      "4. Producción escrita y uso del inglés académico"
+    ]
+  },
+  "EAA-605": {
+    "name": "Evaluación de los Aprendizajes",
+    "description": "Al finalizar el curso, el estudiante comprenderá los fundamentos teóricos, éticos y técnicos de la evaluación del aprendizaje, diseñará sistemas de evaluación coherentes con los propósitos formativos y los contextos educativos, y aplicará estrategias e instrumentos de evaluación auténtica, formativa y sumativa con criterios de validez, equidad y uso pedagógico de los resultados.",
+    "objective": "Al finalizar el curso, el estudiante comprenderá los fundamentos teóricos, éticos y técnicos de la evaluación del aprendizaje, diseñará sistemas de evaluación coherentes con los propósitos formativos y los contextos educativos, y aplicará estrategias e instrumentos de evaluación auténtica, formativa y sumativa con criterios de validez, equidad y uso pedagógico de los resultados.",
+    "competencies": [
+      "Al finalizar el curso, el estudiante comprenderá los fundamentos teóricos, éticos y técnicos de la evaluación del aprendizaje, diseñará sistemas de evaluación coherentes con los propósitos formativos y los contextos educativos, y aplicará estrategias e instrumentos de evaluación auténtica, formativa y sumativa con criterios de validez, equidad y uso pedagógico de los resultados."
+    ],
+    "units": [
+      "1. Fundamentos de la evaluación del aprendizaje",
+      "2. Diseño de instrumentos de evaluación",
+      "3. Evaluación formativa y retroalimentación efectiva",
+      "4. Evaluación a gran escala y uso de resultados"
+    ]
+  },
+  "SID-701": {
+    "name": "Seminario de Investigación I",
+    "description": "El estudiante adquirirá las bases teóricas y metodológicas de la investigación educativa, mediante el estudio de los paradigmas de investigación, los diseños metodológicos cuantitativos y cualitativos y las técnicas de búsqueda y análisis de información científica, con el propósito de construir un proyecto de investigación viable que incluya planteamiento del problema, marco teórico y diseño metodológico preliminar.",
+    "objective": "El estudiante adquirirá las bases teóricas y metodológicas de la investigación educativa, mediante el estudio de los paradigmas de investigación, los diseños metodológicos cuantitativos y cualitativos y las técnicas de búsqueda y análisis de información científica, con el propósito de construir un proyecto de investigación viable que incluya planteamiento del problema, marco teórico y diseño metodológico preliminar.",
+    "competencies": [
+      "El estudiante adquirirá las bases teóricas y metodológicas de la investigación educativa, mediante el estudio de los paradigmas de investigación, los diseños metodológicos cuantitativos y cualitativos y las técnicas de búsqueda y análisis de información científica, con el propósito de construir un proyecto de investigación viable que incluya planteamiento del problema, marco teórico y diseño metodológico preliminar."
+    ],
+    "units": [
+      "Unidad 1. Fundamentos de la investigación educativa",
+      "Unidad 2. Construcción del problema de investigación",
+      "Unidad 3. Marco teórico y estado del arte",
+      "Unidad 4. Diseño metodológico preliminar"
+    ]
+  },
+  "EPP-702": {
+    "name": "Inglés III",
+    "description": "El estudiante consolidará sus competencias comunicativas en inglés a nivel intermedio (B1 del MCER), mediante el desarrollo de las cuatro habilidades lingüísticas en contextos académicos y profesionales, con el propósito de comprender textos especializados, participar en discusiones y producir textos escritos y orales con fluidez, coherencia y precisión gramatical suficientes para su desempeño académico y profesional.",
+    "objective": "El estudiante consolidará sus competencias comunicativas en inglés a nivel intermedio (B1 del MCER), mediante el desarrollo de las cuatro habilidades lingüísticas en contextos académicos y profesionales, con el propósito de comprender textos especializados, participar en discusiones y producir textos escritos y orales con fluidez, coherencia y precisión gramatical suficientes para su desempeño académico y profesional.",
+    "competencies": [
+      "El estudiante consolidará sus competencias comunicativas en inglés a nivel intermedio (B1 del MCER), mediante el desarrollo de las cuatro habilidades lingüísticas en contextos académicos y profesionales, con el propósito de comprender textos especializados, participar en discusiones y producir textos escritos y orales con fluidez, coherencia y precisión gramatical suficientes para su desempeño académico y profesional."
+    ],
+    "units": [
+      "Unidad 1. Comunicación en contextos académicos",
+      "Unidad 2. Estructuras gramaticales intermedias",
+      "Unidad 3. Habilidades de comunicación oral",
+      "Unidad 4. Producción escrita y lectura crítica"
+    ]
+  },
+  "EPP-703": {
+    "name": "Analítica Educativa",
+    "description": "El estudiante comprenderá y aplicará los fundamentos de la analítica educativa (learning analytics), mediante el estudio de los métodos de recolección, procesamiento y visualización de datos educativos, con la finalidad de tomar decisiones informadas sobre el diseño de experiencias de aprendizaje, la detección temprana de riesgo académico y la mejora continua de los procesos formativos.",
+    "objective": "El estudiante comprenderá y aplicará los fundamentos de la analítica educativa (learning analytics), mediante el estudio de los métodos de recolección, procesamiento y visualización de datos educativos, con la finalidad de tomar decisiones informadas sobre el diseño de experiencias de aprendizaje, la detección temprana de riesgo académico y la mejora continua de los procesos formativos.",
+    "competencies": [
+      "El estudiante comprenderá y aplicará los fundamentos de la analítica educativa (learning analytics), mediante el estudio de los métodos de recolección, procesamiento y visualización de datos educativos, con la finalidad de tomar decisiones informadas sobre el diseño de experiencias de aprendizaje, la detección temprana de riesgo académico y la mejora continua de los procesos formativos."
+    ],
+    "units": [
+      "Unidad 1. Fundamentos de la analítica educativa",
+      "Unidad 2. Recolección y preparación de datos educativos",
+      "Unidad 3. Visualización y análisis de datos educativos",
+      "Unidad 4. Aplicaciones y toma de decisiones basada en datos"
+    ]
+  },
+  "IAP-704": {
+    "name": "",
+    "description": "Programa en elaboración.",
+    "objective": "",
+    "competencies": [],
+    "units": []
+  },
+  "EAC-705": {
+    "name": "",
+    "description": "Programa en elaboración.",
+    "objective": "",
+    "competencies": [],
+    "units": []
+  },
+  "DVD-801": {
+    "name": "Seminario de Investigación II",
+    "description": "El estudiante ejecutará el trabajo de campo y analizará los datos de su proyecto de investigación educativa, mediante la aplicación de las técnicas de recolección e instrumentos diseñados en el Seminario I, el procesamiento estadístico o cualitativo de la información obtenida y la redacción de resultados y conclusiones, con el propósito de culminar un reporte de investigación completo, riguroso y defendible académicamente.",
+    "objective": "El estudiante ejecutará el trabajo de campo y analizará los datos de su proyecto de investigación educativa, mediante la aplicación de las técnicas de recolección e instrumentos diseñados en el Seminario I, el procesamiento estadístico o cualitativo de la información obtenida y la redacción de resultados y conclusiones, con el propósito de culminar un reporte de investigación completo, riguroso y defendible académicamente.",
+    "competencies": [
+      "El estudiante ejecutará el trabajo de campo y analizará los datos de su proyecto de investigación educativa, mediante la aplicación de las técnicas de recolección e instrumentos diseñados en el Seminario I, el procesamiento estadístico o cualitativo de la información obtenida y la redacción de resultados y conclusiones, con el propósito de culminar un reporte de investigación completo, riguroso y defendible académicamente."
+    ],
+    "units": [
+      "Unidad 1. Preparación y ejecución del trabajo de campo",
+      "Unidad 2. Análisis de datos cuantitativos",
+      "Unidad 3. Análisis de datos cualitativos",
+      "Unidad 4. Redacción del reporte y comunicación de resultados"
+    ]
+  },
+  "EEA-802": {
+    "name": "Inglés IV",
+    "description": "El estudiante alcanzará un nivel intermedio-alto de competencia comunicativa en inglés (B1+ del MCER), mediante el desarrollo de habilidades de comprensión y producción académica y profesional avanzada, con el propósito de leer literatura especializada, redactar textos académicos formales, participar en discusiones profesionales y prepararse para certificaciones internacionales de dominio del idioma.",
+    "objective": "El estudiante alcanzará un nivel intermedio-alto de competencia comunicativa en inglés (B1+ del MCER), mediante el desarrollo de habilidades de comprensión y producción académica y profesional avanzada, con el propósito de leer literatura especializada, redactar textos académicos formales, participar en discusiones profesionales y prepararse para certificaciones internacionales de dominio del idioma.",
+    "competencies": [
+      "El estudiante alcanzará un nivel intermedio-alto de competencia comunicativa en inglés (B1+ del MCER), mediante el desarrollo de habilidades de comprensión y producción académica y profesional avanzada, con el propósito de leer literatura especializada, redactar textos académicos formales, participar en discusiones profesionales y prepararse para certificaciones internacionales de dominio del idioma."
+    ],
+    "units": [
+      "Unidad 1. Lectura académica y profesional avanzada",
+      "Unidad 2. Estructuras gramaticales avanzadas",
+      "Unidad 3. Producción oral profesional",
+      "Unidad 4. Escritura académica formal y preparación para certificación"
+    ]
+  },
+  "EEA-803": {
+    "name": "Auditoría y Prospectiva de la Calidad Educativa",
+    "description": "El estudiante comprenderá y aplicará los principios de la auditoría educativa y la prospectiva estratégica, mediante el estudio de los modelos de aseguramiento de la calidad, las técnicas de evaluación institucional, los procesos de acreditación y los métodos de análisis prospectivo, con la finalidad de diagnosticar, planificar y mejorar la calidad de los procesos educativos en instituciones de diversos niveles y contextos.",
+    "objective": "El estudiante comprenderá y aplicará los principios de la auditoría educativa y la prospectiva estratégica, mediante el estudio de los modelos de aseguramiento de la calidad, las técnicas de evaluación institucional, los procesos de acreditación y los métodos de análisis prospectivo, con la finalidad de diagnosticar, planificar y mejorar la calidad de los procesos educativos en instituciones de diversos niveles y contextos.",
+    "competencies": [
+      "El estudiante comprenderá y aplicará los principios de la auditoría educativa y la prospectiva estratégica, mediante el estudio de los modelos de aseguramiento de la calidad, las técnicas de evaluación institucional, los procesos de acreditación y los métodos de análisis prospectivo, con la finalidad de diagnosticar, planificar y mejorar la calidad de los procesos educativos en instituciones de diversos niveles y contextos."
+    ],
+    "units": [
+      "Unidad 1. Fundamentos de calidad educativa",
+      "Unidad 2. Auditoría y evaluación institucional educativa",
+      "Unidad 3. Prospectiva estratégica en educación",
+      "Unidad 4. Diseño de planes de mejora y aseguramiento de la calidad"
+    ]
+  },
+  "CLG-804": {
+    "name": "",
+    "description": "Programa en elaboración.",
+    "objective": "",
+    "competencies": [],
+    "units": []
+  },
+  "APC-805": {
+    "name": "",
+    "description": "Programa en elaboración.",
+    "objective": "",
+    "competencies": [],
+    "units": []
+  },
+  "OPT-INTERFACES": {
+    "name": "Interfaces Cerebro-Computadora Aplicadas al Aprendizaje",
+    "description": "El estudiante comprenderá los fundamentos neurocientíficos y tecnológicos de las interfaces cerebro-computadora (BCI), mediante el estudio de los principios de la electroencefalografía, el procesamiento de señales cerebrales y los paradigmas de neurofeedback, con la finalidad de analizar las aplicaciones educativas de estas tecnologías para la medición de estados cognitivos, la personalización del aprendizaje y el diseño de entornos educativos neurorresponsivos.",
+    "objective": "El estudiante comprenderá los fundamentos neurocientíficos y tecnológicos de las interfaces cerebro-computadora (BCI), mediante el estudio de los principios de la electroencefalografía, el procesamiento de señales cerebrales y los paradigmas de neurofeedback, con la finalidad de analizar las aplicaciones educativas de estas tecnologías para la medición de estados cognitivos, la personalización del aprendizaje y el diseño de entornos educativos neurorresponsivos.",
+    "competencies": [
+      "El estudiante comprenderá los fundamentos neurocientíficos y tecnológicos de las interfaces cerebro-computadora (BCI), mediante el estudio de los principios de la electroencefalografía, el procesamiento de señales cerebrales y los paradigmas de neurofeedback, con la finalidad de analizar las aplicaciones educativas de estas tecnologías para la medición de estados cognitivos, la personalización del aprendizaje y el diseño de entornos educativos neurorresponsivos."
+    ],
+    "units": [
+      "Unidad 1. Fundamentos de las interfaces cerebro-computadora",
+      "Unidad 2. Procesamiento de señales cerebrales para educación",
+      "Unidad 3. Neurofeedback y entornos educativos neurorresponsivos",
+      "Unidad 4. Aplicaciones, ética y futuro de las BCI en educación"
+    ]
+  },
+  "OPT-NEUROCIENCIA": {
+    "name": "Neurociencia Computacional y Modelos de Aprendizaje Adaptativo",
+    "description": "El estudiante comprenderá los principios de la neurociencia computacional y los modelos matemáticos del aprendizaje, mediante el estudio de las redes neuronales biológicas y artificiales, los algoritmos de aprendizaje adaptativo y los sistemas tutores inteligentes, con la finalidad de analizar cómo los modelos computacionales del cerebro pueden informar el diseño de tecnologías educativas que se adapten en tiempo real al ritmo, estilo y nivel cognitivo de cada estudiante.",
+    "objective": "El estudiante comprenderá los principios de la neurociencia computacional y los modelos matemáticos del aprendizaje, mediante el estudio de las redes neuronales biológicas y artificiales, los algoritmos de aprendizaje adaptativo y los sistemas tutores inteligentes, con la finalidad de analizar cómo los modelos computacionales del cerebro pueden informar el diseño de tecnologías educativas que se adapten en tiempo real al ritmo, estilo y nivel cognitivo de cada estudiante.",
+    "competencies": [
+      "El estudiante comprenderá los principios de la neurociencia computacional y los modelos matemáticos del aprendizaje, mediante el estudio de las redes neuronales biológicas y artificiales, los algoritmos de aprendizaje adaptativo y los sistemas tutores inteligentes, con la finalidad de analizar cómo los modelos computacionales del cerebro pueden informar el diseño de tecnologías educativas que se adapten en tiempo real al ritmo, estilo y nivel cognitivo de cada estudiante."
+    ],
+    "units": [
+      "Unidad 1. Fundamentos de neurociencia computacional",
+      "Unidad 2. Modelos computacionales del aprendizaje humano",
+      "Unidad 3. Sistemas de aprendizaje adaptativo",
+      "Unidad 4. Diseño, evaluación y ética de tecnologías adaptativas"
+    ]
+  },
+  "OPT-NEUROFEEDBACK": {
+    "name": "Neurofeedback y Estimulación Cognitiva Aplicada",
+    "description": "El estudiante comprenderá y aplicará los principios del neurofeedback y las técnicas de estimulación cognitiva con fundamento neurocientífico, mediante el estudio de los protocolos de entrenamiento cerebral, los mecanismos de autorregulación neurofisiológica y los programas de estimulación cognitiva basados en evidencia, con la finalidad de diseñar intervenciones que potencien las funciones cognitivas del aprendizaje en poblaciones educativas y clínicas.",
+    "objective": "El estudiante comprenderá y aplicará los principios del neurofeedback y las técnicas de estimulación cognitiva con fundamento neurocientífico, mediante el estudio de los protocolos de entrenamiento cerebral, los mecanismos de autorregulación neurofisiológica y los programas de estimulación cognitiva basados en evidencia, con la finalidad de diseñar intervenciones que potencien las funciones cognitivas del aprendizaje en poblaciones educativas y clínicas.",
+    "competencies": [
+      "El estudiante comprenderá y aplicará los principios del neurofeedback y las técnicas de estimulación cognitiva con fundamento neurocientífico, mediante el estudio de los protocolos de entrenamiento cerebral, los mecanismos de autorregulación neurofisiológica y los programas de estimulación cognitiva basados en evidencia, con la finalidad de diseñar intervenciones que potencien las funciones cognitivas del aprendizaje en poblaciones educativas y clínicas."
+    ],
+    "units": [
+      "Unidad 1. Fundamentos del neurofeedback",
+      "Unidad 2. Protocolos de neurofeedback aplicados al aprendizaje",
+      "Unidad 3. Estimulación cognitiva basada en evidencia",
+      "Unidad 4. Diseño de programas y consideraciones éticas"
+    ]
+  },
+  "OPT-REALIDAD-XR": {
+    "name": "",
+    "description": "Programa en elaboración.",
+    "objective": "",
+    "competencies": [],
+    "units": []
+  },
+  "OPT-HOSPITALARIA": {
+    "name": "Pedagogía Hospitalaria y Entornos de Cuidado",
+    "description": "El estudiante comprenderá los fundamentos teóricos y metodológicos de la pedagogía hospitalaria, mediante el estudio de las necesidades educativas de niños, adolescentes y adultos en situación de enfermedad o cuidado prolongado, las estrategias didácticas adaptadas y los marcos normativos de atención educativa en contextos hospitalarios, con la finalidad de diseñar e implementar intervenciones pedagógicas que garanticen la continuidad educativa, el bienestar emocional y el desarrollo integral del educando en entornos de salud.",
+    "objective": "El estudiante comprenderá los fundamentos teóricos y metodológicos de la pedagogía hospitalaria, mediante el estudio de las necesidades educativas de niños, adolescentes y adultos en situación de enfermedad o cuidado prolongado, las estrategias didácticas adaptadas y los marcos normativos de atención educativa en contextos hospitalarios, con la finalidad de diseñar e implementar intervenciones pedagógicas que garanticen la continuidad educativa, el bienestar emocional y el desarrollo integral del educando en entornos de salud.",
+    "competencies": [
+      "El estudiante comprenderá los fundamentos teóricos y metodológicos de la pedagogía hospitalaria, mediante el estudio de las necesidades educativas de niños, adolescentes y adultos en situación de enfermedad o cuidado prolongado, las estrategias didácticas adaptadas y los marcos normativos de atención educativa en contextos hospitalarios, con la finalidad de diseñar e implementar intervenciones pedagógicas que garanticen la continuidad educativa, el bienestar emocional y el desarrollo integral del educando en entornos de salud."
+    ],
+    "units": [
+      "Unidad 1. Fundamentos de la pedagogía hospitalaria",
+      "Unidad 2. Necesidades educativas y psicoemocionales del paciente",
+      "Unidad 3. Estrategias didácticas para entornos hospitalarios y de cuidado",
+      "Unidad 4. Intervención pedagógica en otros entornos de cuidado"
+    ]
+  },
+  "OPT-CORPORATIVA": {
+    "name": "Formación Corporativa y Gestión del Talento Organizacional",
+    "description": "El estudiante analizará y diseñará programas de formación y desarrollo del talento humano en contextos organizacionales, mediante el estudio de los modelos de capacitación corporativa, la detección de necesidades de formación, el diseño instruccional para entornos laborales y la evaluación del impacto de la capacitación, con la finalidad de contribuir al desarrollo profesional de los colaboradores y al logro de los objetivos estratégicos de la organización.",
+    "objective": "El estudiante analizará y diseñará programas de formación y desarrollo del talento humano en contextos organizacionales, mediante el estudio de los modelos de capacitación corporativa, la detección de necesidades de formación, el diseño instruccional para entornos laborales y la evaluación del impacto de la capacitación, con la finalidad de contribuir al desarrollo profesional de los colaboradores y al logro de los objetivos estratégicos de la organización.",
+    "competencies": [
+      "El estudiante analizará y diseñará programas de formación y desarrollo del talento humano en contextos organizacionales, mediante el estudio de los modelos de capacitación corporativa, la detección de necesidades de formación, el diseño instruccional para entornos laborales y la evaluación del impacto de la capacitación, con la finalidad de contribuir al desarrollo profesional de los colaboradores y al logro de los objetivos estratégicos de la organización."
+    ],
+    "units": [
+      "Unidad 1. Fundamentos de la formación corporativa",
+      "Unidad 2. Diagnóstico y detección de necesidades de formación",
+      "Unidad 3. Diseño instruccional para entornos corporativos",
+      "Unidad 4. Evaluación del impacto y gestión del talento"
+    ]
+  },
+  "OPT-CONSULTORIA": {
+    "name": "Consultoría Pedagógica y Desarrollo Organizacional",
+    "description": "El estudiante desarrollará competencias de consultoría pedagógica aplicadas al desarrollo organizacional, mediante el estudio de los modelos de consultoría, las técnicas de diagnóstico institucional, el diseño de intervenciones formativas y la gestión del cambio en organizaciones educativas y no educativas, con la finalidad de ejercer profesionalmente como consultor capaz de diagnosticar, diseñar e implementar soluciones pedagógicas que mejoren el desempeño, la cultura y los resultados de las organizaciones.",
+    "objective": "El estudiante desarrollará competencias de consultoría pedagógica aplicadas al desarrollo organizacional, mediante el estudio de los modelos de consultoría, las técnicas de diagnóstico institucional, el diseño de intervenciones formativas y la gestión del cambio en organizaciones educativas y no educativas, con la finalidad de ejercer profesionalmente como consultor capaz de diagnosticar, diseñar e implementar soluciones pedagógicas que mejoren el desempeño, la cultura y los resultados de las organizaciones.",
+    "competencies": [
+      "El estudiante desarrollará competencias de consultoría pedagógica aplicadas al desarrollo organizacional, mediante el estudio de los modelos de consultoría, las técnicas de diagnóstico institucional, el diseño de intervenciones formativas y la gestión del cambio en organizaciones educativas y no educativas, con la finalidad de ejercer profesionalmente como consultor capaz de diagnosticar, diseñar e implementar soluciones pedagógicas que mejoren el desempeño, la cultura y los resultados de las organizaciones."
+    ],
+    "units": [
+      "Unidad 1. Fundamentos de la consultoría pedagógica",
+      "Unidad 2. Diagnóstico organizacional con enfoque pedagógico",
+      "Unidad 3. Diseño de intervenciones y gestión del cambio",
+      "Unidad 4. Implementación, evaluación y ejercicio profesional"
+    ]
+  },
+  "OPT-INTERVENCION": {
+    "name": "Intervención Educativa en Contextos Clínicos y de Rehabilitación",
+    "description": "El estudiante diseñará e implementará intervenciones educativas en contextos clínicos y de rehabilitación, mediante el estudio de las necesidades de aprendizaje de personas con condiciones neuropsicológicas, trastornos del neurodesarrollo y procesos de rehabilitación, con la finalidad de contribuir a la recuperación funcional, la inclusión educativa y la mejora de la calidad de vida a través de estrategias pedagógicas fundamentadas en la neurociencia y la práctica basada en evidencia.",
+    "objective": "El estudiante diseñará e implementará intervenciones educativas en contextos clínicos y de rehabilitación, mediante el estudio de las necesidades de aprendizaje de personas con condiciones neuropsicológicas, trastornos del neurodesarrollo y procesos de rehabilitación, con la finalidad de contribuir a la recuperación funcional, la inclusión educativa y la mejora de la calidad de vida a través de estrategias pedagógicas fundamentadas en la neurociencia y la práctica basada en evidencia.",
+    "competencies": [
+      "El estudiante diseñará e implementará intervenciones educativas en contextos clínicos y de rehabilitación, mediante el estudio de las necesidades de aprendizaje de personas con condiciones neuropsicológicas, trastornos del neurodesarrollo y procesos de rehabilitación, con la finalidad de contribuir a la recuperación funcional, la inclusión educativa y la mejora de la calidad de vida a través de estrategias pedagógicas fundamentadas en la neurociencia y la práctica basada en evidencia."
+    ],
+    "units": [
+      "Unidad 1. Fundamentos de la intervención educativa en contextos clínicos",
+      "Unidad 2. Intervención en trastornos del neurodesarrollo",
+      "Unidad 3. Intervención educativa en rehabilitación neuropsicológica",
+      "Unidad 4. Diseño de programas y seguimiento de intervenciones"
+    ]
+  }
+}
